@@ -89,6 +89,8 @@ export interface TexteCours {
   salle: string | null;
   profs: string[];
   autonomie: boolean;
+  /** Bloc sans préfixe de groupe (ex. "Salon SAÉ") : le groupe se déduit de la position. */
+  evenement: boolean;
 }
 
 /**
@@ -99,11 +101,26 @@ export interface TexteCours {
  *   "FI3A-SAE5A01-DEV" / "Autonomie FI3A"                 (pas de salle)
  *   "FI3A-FI3A1-R5A09-VirtAv - INFO-013 - ATTAL"          (sous-groupe, une seule ligne)
  *   "FI3A-R5A08-QDev - INFO-013," / "BELAICHE,CHIBANI"     (plusieurs profs)
+ *   "Salon SAÉ - !" / "CHIBANI"                            (événement sans groupe)
+ * @param groupesConnus groupes de la promo (ex. ["FI3A", "FI3C"]) : un texte qui ne commence
+ *   par aucun d'eux est un événement, dont le groupe sera déduit de la position du bloc.
  */
-export function interpreterTexte(lignesTexte: string[]): TexteCours {
+export function interpreterTexte(lignesTexte: string[], groupesConnus?: string[]): TexteCours {
   const [ligne1 = '', ...reste] = lignesTexte;
   const parties = ligne1.split(/\s+-\s+/).map((p) => p.trim());
   const tete = parties[0] ?? '';
+  const nettoyerSalle = (s: string | undefined) => {
+    const v = s ? s.replace(/[.,;\s]+$/, '').trim() : '';
+    return /[A-Za-z0-9]{2,}/.test(v) ? v : null; // "!" ou vide : pas une salle
+  };
+
+  if (groupesConnus?.length && !groupesConnus.includes(tete.split('-')[0].trim())) {
+    const autres = [...parties.slice(2), ...reste].filter(Boolean).join(',');
+    return {
+      groupe: '', sousGroupe: null, code: null, nom: tete, salle: nettoyerSalle(parties[1]),
+      profs: autres.split(',').map((p) => p.trim()).filter(Boolean), autonomie: false, evenement: true,
+    };
+  }
 
   const tokens = tete.split('-');
   const groupe = tokens.shift() ?? '';
@@ -116,7 +133,6 @@ export function interpreterTexte(lignesTexte: string[]): TexteCours {
   const code = mCode ? mCode[1].toUpperCase() : null;
   const nom = (mCode ? mCode[2] : module).trim() || code || module;
 
-  const nettoyerSalle = (s: string | undefined) => (s ? s.replace(/[.,;\s]+$/, '').trim() || null : null);
   const salle = nettoyerSalle(parties[1]);
 
   // Profs : 3e partie de la ligne 1 (format sous-groupe) ou lignes suivantes.
@@ -126,7 +142,7 @@ export function interpreterTexte(lignesTexte: string[]): TexteCours {
     ? []
     : brutProfs.split(',').map((p) => p.trim()).filter(Boolean);
 
-  return { groupe, sousGroupe, code, nom, salle, profs, autonomie };
+  return { groupe, sousGroupe, code, nom, salle, profs, autonomie, evenement: false };
 }
 
 // ---------- page complète ----------
@@ -205,15 +221,42 @@ export function parserPage(html: string): PageEdt {
   }
   const versMinutes = (x: number) => Math.round((DEBUT_GRILLE_MIN + ((x - origine) / pxParHeure) * 60) / 5) * 5;
 
-  // Blocs de cours
+  // Groupes de la promo : étiquettes à droite de la grille (" FI3A<br>FI3C").
+  const bordDroit = (() => {
+    const g = panneau.querySelectorAll('div').find((d) => (d.getAttribute('id') ?? '').startsWith('LayerQuadGroup'));
+    const st = g ? lireStyle(g) : {};
+    const v = px(st, 'left') + px(st, 'width');
+    return Number.isFinite(v) ? v : 1300;
+  })();
+  const enfants = panneau.childNodes.filter((n): n is HTMLElement => (n as HTMLElement).tagName === 'DIV');
+  const groupesConnus = [
+    ...new Set(
+      enfants
+        .filter((d) => px(lireStyle(d), 'left') >= bordDroit - 5)
+        .flatMap((d) => lignes(d).join(' ').split(/\s+/))
+        .filter((t) => /^[A-Z][A-Z0-9]+$/.test(t)),
+    ),
+  ];
+
+  // Blocs de cours : div.dd, mais aussi les autres blocs placés dans la grille (événements comme "Salon SAÉ").
+  const blocs = enfants.filter((d) => {
+    if (d.classList.contains('dd')) return true;
+    const id = d.getAttribute('id') ?? '';
+    if (id.startsWith('LayerQuad') || d.querySelector('table.LayerDay')) return false;
+    const st = lireStyle(d);
+    const [l, t, w, h] = [px(st, 'left'), px(st, 'top'), px(st, 'width'), px(st, 'height')];
+    return [l, t, w, h].every(Number.isFinite) && w >= 8 && h >= 8 && l >= origine - 10 && l < bordDroit - 5 && lignes(d).length > 0;
+  });
+
   const vus = new Set<string>();
   const ids = new Map<string, number>();
   const cours: Cours[] = [];
-  for (const bloc of panneau.querySelectorAll('div.dd')) {
+  for (const bloc of blocs) {
     const style = lireStyle(bloc);
     const left = px(style, 'left');
     const top = px(style, 'top');
     const width = px(style, 'width');
+    const height = px(style, 'height');
     const cellule = bloc.querySelector('span.tpetit') ?? bloc.querySelector('td') ?? bloc;
     const texte = lignes(cellule);
     const brut = texte.join(' | ');
@@ -226,35 +269,49 @@ export function parserPage(html: string): PageEdt {
       avertissements.push(`Bloc hors des jours (top=${top}) : ${brut}`);
       continue;
     }
+    const jour = jours[iJour];
     const debut = versMinutes(left);
     const fin = versMinutes(left + width);
-    const t = interpreterTexte(texte);
-    if (!t.code) avertissements.push(`Module non reconnu : ${brut}`);
+    const t = interpreterTexte(texte, groupesConnus);
+    if (!t.code && !t.evenement) avertissements.push(`Module non reconnu : ${brut}`);
+
+    // Groupe(s) : d'après le texte, sinon d'après la position (moitié haute = 1er groupe ;
+    // un bloc sur toute la hauteur du jour concerne toute la promo).
+    let groupes = [t.groupe];
+    if (t.evenement) {
+      const rel = top - jour.top;
+      if (!groupesConnus.length) groupes = [''];
+      else if (Number.isFinite(height) && height >= jour.hauteur * 0.6) groupes = groupesConnus;
+      else groupes = [groupesConnus[Math.min(groupesConnus.length - 1, Math.floor((rel / jour.hauteur) * groupesConnus.length))]];
+    }
 
     const date = datesJours[iJour];
-    const cle = [date, debut, fin, brut].join('|');
-    if (vus.has(cle)) continue; // Formadep répète souvent le même bloc
-    vus.add(cle);
+    for (const groupe of groupes) {
+      const cle = [date, debut, fin, groupe, brut].join('|');
+      if (vus.has(cle)) continue; // Formadep répète souvent le même bloc
+      vus.add(cle);
 
-    let id = `${date}_${hhmm(debut)}_${t.sousGroupe ?? t.groupe}_${t.code ?? t.nom.replace(/\W+/g, '')}`;
-    const n = ids.get(id) ?? 0;
-    ids.set(id, n + 1);
-    if (n > 0) id += `_${n + 1}`;
+      const etiquette = t.code ?? (t.nom.normalize('NFD').replace(/[^A-Za-z0-9]+/g, '') || 'bloc');
+      let id = `${date}_${hhmm(debut)}_${t.sousGroupe ?? groupe}_${etiquette}`;
+      const n = ids.get(id) ?? 0;
+      ids.set(id, n + 1);
+      if (n > 0) id += `_${n + 1}`;
 
-    cours.push({
-      id,
-      date,
-      debut: hhmm(debut),
-      fin: hhmm(fin),
-      groupe: t.groupe,
-      sousGroupe: t.sousGroupe,
-      code: t.code,
-      nom: t.nom,
-      salle: t.salle,
-      profs: t.profs,
-      autonomie: t.autonomie,
-      brut,
-    });
+      cours.push({
+        id,
+        date,
+        debut: hhmm(debut),
+        fin: hhmm(fin),
+        groupe,
+        sousGroupe: t.sousGroupe,
+        code: t.code,
+        nom: t.nom,
+        salle: t.salle,
+        profs: t.profs,
+        autonomie: t.autonomie,
+        brut,
+      });
+    }
   }
 
   cours.sort((a, b) => (a.date + a.debut + a.groupe).localeCompare(b.date + b.debut + b.groupe));

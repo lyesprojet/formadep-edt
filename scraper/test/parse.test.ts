@@ -7,7 +7,7 @@ const fixture = (n: number) => readFileSync(new URL(`./fixtures/semaine${n}.html
 describe('interpreterTexte', () => {
   it('module avec espace et salle composée', () => {
     expect(interpreterTexte(['FI3A-R5A10 NouvBD - RT-AMPHI', 'CHIBANI'])).toEqual({
-      groupe: 'FI3A', sousGroupe: null, code: 'R5A10', nom: 'NouvBD', salle: 'RT-AMPHI', profs: ['CHIBANI'], autonomie: false,
+      groupe: 'FI3A', sousGroupe: null, code: 'R5A10', nom: 'NouvBD', salle: 'RT-AMPHI', profs: ['CHIBANI'], autonomie: false, evenement: false,
     });
   });
 
@@ -34,6 +34,15 @@ describe('interpreterTexte', () => {
   it('format inconnu : garde le texte comme nom', () => {
     const t = interpreterTexte(['FI3A-Réunion de rentrée - AMPHI']);
     expect(t).toMatchObject({ groupe: 'FI3A', code: null, nom: 'Réunion de rentrée', salle: 'AMPHI' });
+  });
+
+  it('événements sans préfixe de groupe (textes relevés sur Formadep)', () => {
+    const g = ['FI3A', 'FI3C'];
+    expect(interpreterTexte(['Salon SAÉ - !', 'CHIBANI'], g)).toMatchObject({ evenement: true, groupe: '', nom: 'Salon SAÉ', salle: null, profs: ['CHIBANI'] });
+    expect(interpreterTexte(['Déjeuner Info - !,', 'ALCOLEI,CASTRO'], g)).toMatchObject({ nom: 'Déjeuner Info', salle: null, profs: ['ALCOLEI', 'CASTRO'] });
+    expect(interpreterTexte(['R5.03 Evaluation - AMPHI-CHIMIE.', 'LORAUD'], g)).toMatchObject({ nom: 'R5.03 Evaluation', salle: 'AMPHI-CHIMIE', profs: ['LORAUD'] });
+    // Un cours normal reste un cours normal quand on donne les groupes.
+    expect(interpreterTexte(['FI3A-R5A10 NouvBD - RT-AMPHI', 'CHIBANI'], g)).toMatchObject({ evenement: false, groupe: 'FI3A', code: 'R5A10' });
   });
 });
 
@@ -115,9 +124,23 @@ describe('parserPage, semaine 50', () => {
   const page = parserPage(fixture(50));
   const c = page.semaine.cours;
 
-  it('semaine et nombre de cours', () => {
+  it('semaine et nombre de cours (30 cours + Salon SAÉ pour 2 groupes + 1 évaluation)', () => {
     expect(page.semaine.lundi).toBe('2026-12-07');
-    expect(c).toHaveLength(30);
+    expect(page.avertissements).toEqual([]);
+    expect(c).toHaveLength(33);
+  });
+
+  it('événement sur toute la hauteur du jour : pour toute la promo', () => {
+    const salon = c.filter((x) => x.nom === 'Salon SAÉ').map((x) => `${x.id} ${x.debut}-${x.fin} ${x.groupe} ${x.profs}`);
+    expect(salon).toEqual([
+      '2026-12-08_09:00_FI3A_SalonSAE 09:00-13:00 FI3A CHIBANI',
+      '2026-12-08_09:00_FI3C_SalonSAE 09:00-13:00 FI3C CHIBANI',
+    ]);
+  });
+
+  it('événement sur une demi-hauteur : groupe déduit de la position', () => {
+    const ev = c.filter((x) => x.nom === 'R5.03 Evaluation');
+    expect(ev.map((x) => `${x.date} ${x.debut}-${x.fin} ${x.groupe} ${x.salle}`)).toEqual(['2026-12-07 15:45-17:15 FI3C AMPHI-CHIMIE']);
   });
 
   it('anglais par sous-groupe, y compris en FI3C', () => {
