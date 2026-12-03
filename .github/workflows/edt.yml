@@ -7,6 +7,11 @@ on:
     # Le 1er du mois : maintien en vie (GitHub désactive les tâches planifiées après 60 jours sans activité).
     - cron: '17 4 1 * *'
   workflow_dispatch:
+    inputs:
+      notification_test:
+        description: Envoyer une notification de test à tous les abonnés
+        type: boolean
+        default: false
 
 permissions:
   contents: write # commit de data/
@@ -60,6 +65,7 @@ jobs:
           VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
           VAPID_SUBJECT: ${{ secrets.VAPID_SUBJECT }}
           ABONNEMENTS: ${{ secrets.ABONNEMENTS }}
+          NOTIF_TEST: ${{ inputs.notification_test }}
         run: npm run notify
 
       - name: Maintien en vie

@@ -103,16 +103,27 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
   const changements: Changement[] = fichier && existsSync(fichier) ? JSON.parse(readFileSync(fichier, 'utf8')) : [];
   const { VAPID_PUBLIC_KEY, VAPID_PRIVATE_KEY, VAPID_SUBJECT } = process.env;
 
-  if (!changements.length) {
+  const test = process.env.NOTIF_TEST === 'true';
+
+  if (!changements.length && !test) {
     console.log('aucun changement, rien à envoyer');
   } else if (!VAPID_PUBLIC_KEY || !VAPID_PRIVATE_KEY) {
     console.log('clés VAPID absentes : notifications désactivées');
   } else {
     setVapidDetails(VAPID_SUBJECT || 'mailto:formadep-edt@users.noreply.github.com', VAPID_PUBLIC_KEY, VAPID_PRIVATE_KEY);
     const abonnes = lireAbonnes(process.env.ABONNEMENTS);
-    const bilan = await envoyer(changements, abonnes, async (abonnement, contenu) => {
+    const envoyeur: Envoyeur = async (abonnement, contenu) => {
       await sendNotification(abonnement, JSON.stringify(contenu), { TTL: 24 * 3600, urgency: 'high', topic: contenu.tag.slice(0, 32).replace(/[^A-Za-z0-9_-]/g, '') });
-    });
+    };
+    if (test) {
+      // Lancement manuel avec l'option "notification de test" : un message à chaque abonné.
+      for (const a of abonnes) {
+        await envoyeur(a.abonnement, { title: 'Notification de test', body: `Ça marche, ${a.nom} ! Tu seras prévenu si ton EDT change.`, url: './', tag: 'test' })
+          .then(() => console.log(`test envoyé à ${a.nom}`))
+          .catch((e) => console.log(`échec du test pour ${a.nom} : ${(e as Error).message}`));
+      }
+    }
+    const bilan = await envoyer(changements, abonnes, envoyeur);
     console.log(`notifications : ${bilan.envoyees} envoyée(s), ${bilan.echecs} échec(s), ${bilan.expires.length} abonnement(s) expiré(s)`);
     if (bilan.echecs > 0 && bilan.envoyees === 0) process.exit(1);
   }
