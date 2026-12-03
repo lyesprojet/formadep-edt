@@ -3,7 +3,15 @@
 [![Tests](https://github.com/lyesprojet/formadep-edt/actions/workflows/tests.yml/badge.svg)](https://github.com/lyesprojet/formadep-edt/actions/workflows/tests.yml)
 [![Mise à jour de l'EDT](https://github.com/lyesprojet/formadep-edt/actions/workflows/edt.yml/badge.svg)](https://github.com/lyesprojet/formadep-edt/actions/workflows/edt.yml)
 
+[![Déploiement de l'app](https://github.com/lyesprojet/formadep-edt/actions/workflows/pages.yml/badge.svg)](https://github.com/lyesprojet/formadep-edt/actions/workflows/pages.yml)
+
 PWA d'emploi du temps pour les IUT sous Formadep : récupération automatique via GitHub Actions et notifications quand un cours change. Configurée pour le BUT Info FI3.
+
+**[Ouvrir l'app](https://lyesprojet.github.io/formadep-edt/)** (sur iPhone : Safari, Partager, « Sur l'écran d'accueil »)
+
+| Jour | Semaine | Réglages |
+| --- | --- | --- |
+| <img src="docs/captures/jour.png" width="240" alt="Vue jour : résumé, cartes de cours, salle modifiée en citron vert"> | <img src="docs/captures/semaine.png" width="240" alt="Vue semaine en grille"> | <img src="docs/captures/reglages.png" width="240" alt="Réglages : groupe, notifications, derniers changements"> |
 
 ## Fonctionnement
 
@@ -34,8 +42,13 @@ scraper/            script lancé par GitHub Actions
   src/capture.ts    enregistre une page réelle pour les tests
   test/             tests (vitest) + fixtures
 data/               edt.json et changements.json, générés par le workflow
-app/                PWA (à venir)
-.github/workflows/  edt.yml (planifié) et tests.yml (CI)
+app/                PWA (React, Vite, TypeScript)
+  src/ecrans/       Jour, Semaine, Réglages
+  src/lib/          données (cache), calculs de la journée, format, notifications
+  src/sw.ts         service worker : hors ligne, réception des notifications
+  scripts/icons.mjs génère les icônes depuis le logo (texte converti en tracés)
+docs/captures/      captures d'écran du README
+.github/workflows/  edt.yml (planifié), tests.yml (CI), pages.yml (déploiement de l'app)
 ```
 
 ## Scraper
@@ -73,6 +86,21 @@ Les blocs répétés à l'identique sont dédoublonnés.
 `salle`, `modification` (heure de fin ou enseignant). Les cours passés et les semaines nouvellement publiées
 sont ignorés ; une semaine qui se vide d'un coup est considérée comme suspecte et l'ancienne version est gardée.
 
+## App (PWA)
+
+```bash
+cd app
+npm install
+npm run dev       # http://localhost:5173/formadep-edt/
+npm test
+npm run build
+```
+
+- Lit `data/edt.json` et `data/changements.json` directement sur le dépôt (raw.githubusercontent.com),
+  les garde en cache et reste utilisable hors ligne.
+- Filtre par groupe et sous-groupe (choix mémorisé), met en avant les cours modifiés dans les 7 derniers jours.
+- Déployée sur GitHub Pages par `pages.yml` à chaque modification de `app/`.
+
 ## Notifications
 
 Envoyées par Web Push (protocole standard, clés VAPID), donc reçues par la PWA installée sur l'écran d'accueil,
@@ -97,4 +125,11 @@ au-delà de 3 changements d'un coup, ils sont regroupés en une seule notificati
 ]
 ```
 
+Il faut aussi la clé publique côté app : onglet **Variables** de la même page, variable `VAPID_PUBLIC_KEY`
+(même valeur que le secret). Le bloc à ajouter dans `ABONNEMENTS` est généré par l'app, dans Réglages > Notifications.
+
 Sans clés VAPID, le workflow tourne normalement et n'envoie simplement pas de notification.
+
+### GitHub Pages
+
+`Settings > Pages > Build and deployment > Source` : **GitHub Actions**.
