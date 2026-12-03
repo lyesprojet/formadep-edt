@@ -1,0 +1,69 @@
+name: Mise à jour de l'EDT
+
+on:
+  schedule:
+    # Toutes les 30 min de 5h à 21h UTC (6h-22h30 l'hiver, 7h-23h30 l'été à Paris).
+    - cron: '*/30 5-21 * * *'
+    # Le 1er du mois : maintien en vie (GitHub désactive les tâches planifiées après 60 jours sans activité).
+    - cron: '17 4 1 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write # commit de data/
+  actions: write # réactivation du workflow (maintien en vie)
+
+concurrency:
+  group: edt
+  cancel-in-progress: false
+
+jobs:
+  mise-a-jour:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: scraper
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: scraper/package-lock.json
+
+      - run: npm ci
+
+      - name: Récupérer l'EDT et détecter les changements
+        env:
+          CHANGEMENTS_OUT: ${{ runner.temp }}/changements.json
+        run: npm start
+
+      - name: Commiter data/ si l'EDT a changé
+        working-directory: .
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "Rien à commiter"
+          else
+            git commit -m "data: mise à jour de l'emploi du temps"
+            git pull --rebase
+            git push
+          fi
+
+      - name: Envoyer les notifications
+        env:
+          CHANGEMENTS_IN: ${{ runner.temp }}/changements.json
+          VAPID_PUBLIC_KEY: ${{ secrets.VAPID_PUBLIC_KEY }}
+          VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
+          VAPID_SUBJECT: ${{ secrets.VAPID_SUBJECT }}
+          ABONNEMENTS: ${{ secrets.ABONNEMENTS }}
+        run: npm run notify
+
+      - name: Maintien en vie
+        if: github.event.schedule == '17 4 1 * *'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X PUT "repos/${{ github.repository }}/actions/workflows/edt.yml/enable"
