@@ -10,6 +10,11 @@ import type { PageEdt } from './parse.ts';
 const SEMAINES_PASSEES_GARDEES = 4;
 /** Nombre d'entrées gardées dans l'historique des changements. */
 const HISTORIQUE_MAX = 50;
+/**
+ * Au-delà, les changements d'un même passage sont considérés comme un artefact (correction du
+ * parser, page Formadep anormale) : les données sont mises à jour, mais sans notification ni historique.
+ */
+export const SEUIL_CHANGEMENTS_MASSIFS = 15;
 
 export function maintenantParis(d = new Date()): string {
   const f = new Intl.DateTimeFormat('sv-SE', {
@@ -62,7 +67,13 @@ export async function executer(o: OptionsExecution): Promise<ResultatExecution> 
     semaines: [...passees, ...recuperees].sort((a, b) => a.lundi.localeCompare(b.lundi)),
   };
 
-  const { changements, semainesSuspectes } = comparer(ancien, candidat, maintenantParis(maintenant));
+  const comparaison = comparer(ancien, candidat, maintenantParis(maintenant));
+  const { semainesSuspectes } = comparaison;
+  let changements = comparaison.changements;
+  if (changements.length > SEUIL_CHANGEMENTS_MASSIFS) {
+    log(`${changements.length} changements d'un coup : probablement une évolution du scraper ou une anomalie de Formadep. Données mises à jour, aucune notification envoyée.`);
+    changements = [];
+  }
   if (semainesSuspectes.length) {
     log(`semaines suspectes, ancienne version conservée : ${semainesSuspectes.join(', ')}`);
     const anciennes = new Map((ancien?.semaines ?? []).map((s) => [s.lundi, s]));

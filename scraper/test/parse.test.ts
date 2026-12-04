@@ -130,6 +130,13 @@ describe('parserPage, semaine 50', () => {
     expect(c).toHaveLength(33);
   });
 
+  it('régression : les cours FI3C restent en FI3C (étiquettes de groupe dans un tableau imbriqué)', () => {
+    const parGroupe = (g: string) => c.filter((x) => x.groupe === g);
+    expect(parGroupe('FI3A').length + parGroupe('FI3C').length).toBe(c.length);
+    expect(c.filter((x) => x.brut.startsWith('FI3C-') && x.groupe !== 'FI3C')).toEqual([]);
+    expect(c.filter((x) => x.brut.startsWith('FI3') && !x.code)).toEqual([]);
+  });
+
   it('événement sur toute la hauteur du jour : pour toute la promo', () => {
     const salon = c.filter((x) => x.nom === 'Salon SAÉ').map((x) => `${x.id} ${x.debut}-${x.fin} ${x.groupe} ${x.profs}`);
     expect(salon).toEqual([

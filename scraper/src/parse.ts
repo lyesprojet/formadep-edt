@@ -58,7 +58,7 @@ function decoder(s: string): string {
 function lignes(el: HTMLElement): string[] {
   return el.innerHTML
     .split(/<br\s*\/?>/i)
-    .map((p) => decoder(p.replace(/<[^>]*>/g, '')).replace(/\s+/g, ' ').trim())
+    .map((p) => decoder(p.replace(/<[^>]*>/g, ' ')).replace(/\s+/g, ' ').trim())
     .filter(Boolean);
 }
 
@@ -229,14 +229,22 @@ export function parserPage(html: string): PageEdt {
     return Number.isFinite(v) ? v : 1300;
   })();
   const enfants = panneau.childNodes.filter((n): n is HTMLElement => (n as HTMLElement).tagName === 'DIV');
-  const groupesConnus = [
-    ...new Set(
-      enfants
-        .filter((d) => px(lireStyle(d), 'left') >= bordDroit - 5)
-        .flatMap((d) => lignes(d).join(' ').split(/\s+/))
-        .filter((t) => /^[A-Z][A-Z0-9]+$/.test(t)),
-    ),
-  ];
+
+  // Groupes de la promo : préfixes des cours ("FI3A-...", "FI3C-..."), rangés de haut en bas
+  // d'après leur position dans la ligne du jour. On ne se fie pas aux étiquettes à droite de la
+  // grille, dont la mise en page (tableaux imbriqués) est fragile.
+  const positions = new Map<string, number[]>();
+  for (const d of enfants.filter((e) => e.classList.contains('dd'))) {
+    const st = lireStyle(d);
+    const top = px(st, 'top');
+    const jour = jours.find((j) => top >= j.top - 1 && top < j.top + j.hauteur);
+    const prefixe = (lignes(d.querySelector('span.tpetit') ?? d)[0] ?? '').split('-')[0].trim();
+    if (!jour || !/^[A-Z][A-Z0-9]+$/.test(prefixe)) continue;
+    if (!positions.has(prefixe)) positions.set(prefixe, []);
+    positions.get(prefixe)!.push((top - jour.top) / jour.hauteur);
+  }
+  const moyenne = (v: number[]) => v.reduce((a, b) => a + b, 0) / v.length;
+  const groupesConnus = [...positions].sort(([, a], [, b]) => moyenne(a) - moyenne(b)).map(([g]) => g);
 
   // Blocs de cours : div.dd, mais aussi les autres blocs placés dans la grille (événements comme "Salon SAÉ").
   const blocs = enfants.filter((d) => {

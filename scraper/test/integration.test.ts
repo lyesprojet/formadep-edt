@@ -1,4 +1,4 @@
-import { mkdtempSync, readFileSync } from 'node:fs';
+import { existsSync, mkdtempSync, readFileSync } from 'node:fs';
 import { createServer, type Server } from 'node:http';
 import type { AddressInfo } from 'node:net';
 import { tmpdir } from 'node:os';
@@ -85,6 +85,21 @@ describe('executer (bout en bout)', () => {
     expect(edt.semaines.map((s) => s.lundi)).toEqual(['2026-11-30', '2026-12-07']);
     expect(JSON.parse(readFileSync(join(dossier, 'changements.json'), 'utf8')).entrees).toHaveLength(1);
     expect(JSON.parse(readFileSync(sortie, 'utf8'))).toHaveLength(1);
+  });
+
+  it('changements massifs : données mises à jour, sans notification ni historique', async () => {
+    const dossier = mkdtempSync(join(tmpdir(), 'edt-'));
+    const log = () => {};
+    const maintenant = new Date('2026-12-03T07:00:00Z');
+    await executer({ dossierData: dossier, recuperer: async () => pages, maintenant, log });
+    const casse = structuredClone(pages);
+    for (const c of casse[1].semaine.cours) c.salle = 'B-000'; // 33 cours modifiés d'un coup
+    const sortie = join(dossier, 'sortie.json');
+    const r = await executer({ dossierData: dossier, recuperer: async () => casse, maintenant, log, sortieChangements: sortie });
+    expect(r.modifie).toBe(true);
+    expect(r.changements).toEqual([]);
+    expect(JSON.parse(readFileSync(sortie, 'utf8'))).toEqual([]);
+    expect(existsSync(join(dossier, 'changements.json'))).toBe(false);
   });
 
   it('garde les semaines passées', async () => {
