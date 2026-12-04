@@ -1,43 +1,27 @@
 {
   "version": 1,
   "promo": "FI3",
-  "genereLe": "2026-12-03T23:53:53.991Z",
+  "genereLe": "2026-12-04T00:01:08.942Z",
   "semaines": [
     {
       "numero": 49,
       "lundi": "2026-11-30",
       "cours": [
         {
-          "id": "2026-11-30_09:30_FI3A_FI3CR5C08IA",
+          "id": "2026-11-30_09:30_FI3C_R5C08",
           "date": "2026-11-30",
           "debut": "09:30",
           "fin": "11:00",
-          "groupe": "FI3A",
+          "groupe": "FI3C",
           "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-R5C08 IA",
+          "code": "R5C08",
+          "nom": "IA",
           "salle": "INFO-002",
           "profs": [
             "ATTAL"
           ],
           "autonomie": false,
           "brut": "FI3C-R5C08 IA - INFO-002 | ATTAL"
-        },
-        {
-          "id": "2026-11-30_11:15_FI3A_FI3CSAE5C01DATA",
-          "date": "2026-11-30",
-          "debut": "11:15",
-          "fin": "12:45",
-          "groupe": "FI3A",
-          "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-SAE5C01-DATA",
-          "salle": "INFO-002",
-          "profs": [
-            "Autonomie FI3C"
-          ],
-          "autonomie": false,
-          "brut": "FI3C-SAE5C01-DATA - INFO-002 | Autonomie FI3C"
         },
         {
           "id": "2026-11-30_11:15_FI3A_R5A09",
@@ -56,20 +40,18 @@
           "brut": "FI3A-R5A09-VirtAv - INFO-013 | ATTAL"
         },
         {
-          "id": "2026-11-30_14:00_FI3A_FI3CR5C03COM",
+          "id": "2026-11-30_11:15_FI3C_SAE5C01",
           "date": "2026-11-30",
-          "debut": "14:00",
-          "fin": "15:30",
-          "groupe": "FI3A",
+          "debut": "11:15",
+          "fin": "12:45",
+          "groupe": "FI3C",
           "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-R5C03 COM",
+          "code": "SAE5C01",
+          "nom": "DATA",
           "salle": "INFO-002",
-          "profs": [
-            "LORAUD"
-          ],
-          "autonomie": false,
-          "brut": "FI3C-R5C03 COM - INFO-002 | LORAUD"
+          "profs": [],
+          "autonomie": true,
+          "brut": "FI3C-SAE5C01-DATA - INFO-002 | Autonomie FI3C"
         },
         {
           "id": "2026-11-30_14:00_FI3A_R5A09",
@@ -88,6 +70,22 @@
           "brut": "FI3A-R5A09-VirtAv - INFO-013 | ATTAL"
         },
         {
+          "id": "2026-11-30_14:00_FI3C_R5C03",
+          "date": "2026-11-30",
+          "debut": "14:00",
+          "fin": "15:30",
+          "groupe": "FI3C",
+          "sousGroupe": null,
+          "code": "R5C03",
+          "nom": "COM",
+          "salle": "INFO-002",
+          "profs": [
+            "LORAUD"
+          ],
+          "autonomie": false,
+          "brut": "FI3C-R5C03 COM - INFO-002 | LORAUD"
+        },
+        {
           "id": "2026-11-30_15:45_FI3A_SAE5A01",
           "date": "2026-11-30",
           "debut": "15:45",
@@ -102,19 +100,17 @@
           "brut": "FI3A-SAE5A01-DEV | Autonomie FI3A"
         },
         {
-          "id": "2026-11-30_15:45_FI3A_FI3CSAE5C01DATA",
+          "id": "2026-11-30_15:45_FI3C_SAE5C01",
           "date": "2026-11-30",
           "debut": "15:45",
           "fin": "17:15",
-          "groupe": "FI3A",
+          "groupe": "FI3C",
           "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-SAE5C01-DATA",
+          "code": "SAE5C01",
+          "nom": "DATA",
           "salle": "INFO-002",
-          "profs": [
-            "Autonomie FI3C"
-          ],
-          "autonomie": false,
+          "profs": [],
+          "autonomie": true,
           "brut": "FI3C-SAE5C01-DATA - INFO-002 | Autonomie FI3C"
         },
         {
@@ -134,36 +130,20 @@
           "brut": "FI3A-R5A07-AutoProd - INFO-013 | CHIBANI"
         },
         {
-          "id": "2026-12-01_09:30_FI3A_FI3CR5C11OptimSys",
+          "id": "2026-12-01_09:30_FI3C_R5C11",
           "date": "2026-12-01",
           "debut": "09:30",
           "fin": "11:00",
-          "groupe": "FI3A",
+          "groupe": "FI3C",
           "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-R5C11 OptimSys",
+          "code": "R5C11",
+          "nom": "OptimSys",
           "salle": "INFO-002",
           "profs": [
             "DELECHELLE"
           ],
           "autonomie": false,
           "brut": "FI3C-R5C11 OptimSys - INFO-002 | DELECHELLE"
-        },
-        {
-          "id": "2026-12-01_11:15_FI3A_FI3CSAE5C01DATA",
-          "date": "2026-12-01",
-          "debut": "11:15",
-          "fin": "12:45",
-          "groupe": "FI3A",
-          "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-SAE5C01-DATA",
-          "salle": "INFO-002",
-          "profs": [
-            "CHIBANI"
-          ],
-          "autonomie": false,
-          "brut": "FI3C-SAE5C01-DATA - INFO-002 | CHIBANI"
         },
         {
           "id": "2026-12-01_11:15_FI3A_R5A12",
@@ -182,20 +162,20 @@
           "brut": "FI3A-R5A12 ModelMath - INFO-013 | CARTIER"
         },
         {
-          "id": "2026-12-01_14:00_FI3A_FI3CSAE5C01DATA",
+          "id": "2026-12-01_11:15_FI3C_SAE5C01",
           "date": "2026-12-01",
-          "debut": "14:00",
-          "fin": "17:00",
-          "groupe": "FI3A",
+          "debut": "11:15",
+          "fin": "12:45",
+          "groupe": "FI3C",
           "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-SAE5C01-DATA",
+          "code": "SAE5C01",
+          "nom": "DATA",
           "salle": "INFO-002",
           "profs": [
-            "Autonomie FI3C"
+            "CHIBANI"
           ],
           "autonomie": false,
-          "brut": "FI3C-SAE5C01-DATA - INFO-002 | Autonomie FI3C"
+          "brut": "FI3C-SAE5C01-DATA - INFO-002 | CHIBANI"
         },
         {
           "id": "2026-12-01_14:00_FI3A_R5A12",
@@ -212,6 +192,20 @@
           ],
           "autonomie": false,
           "brut": "FI3A-R5A12 ModelMath - INFO-013 | CARTIER"
+        },
+        {
+          "id": "2026-12-01_14:00_FI3C_SAE5C01",
+          "date": "2026-12-01",
+          "debut": "14:00",
+          "fin": "17:00",
+          "groupe": "FI3C",
+          "sousGroupe": null,
+          "code": "SAE5C01",
+          "nom": "DATA",
+          "salle": "INFO-002",
+          "profs": [],
+          "autonomie": true,
+          "brut": "FI3C-SAE5C01-DATA - INFO-002 | Autonomie FI3C"
         },
         {
           "id": "2026-12-01_15:45_FI3A_SAE5A01",
@@ -244,19 +238,17 @@
           "brut": "FI3A-R5A07-AutoProd - INFO-013 | CHIBANI"
         },
         {
-          "id": "2026-12-02_09:45_FI3A_FI3CSAE5C01DATA",
+          "id": "2026-12-02_09:45_FI3C_SAE5C01",
           "date": "2026-12-02",
           "debut": "09:45",
           "fin": "12:45",
-          "groupe": "FI3A",
+          "groupe": "FI3C",
           "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-SAE5C01-DATA",
+          "code": "SAE5C01",
+          "nom": "DATA",
           "salle": "INFO-002",
-          "profs": [
-            "Autonomie FI3C"
-          ],
-          "autonomie": false,
+          "profs": [],
+          "autonomie": true,
           "brut": "FI3C-SAE5C01-DATA - INFO-002 | Autonomie FI3C"
         },
         {
@@ -276,22 +268,6 @@
           "brut": "FI3A-R5A03-COM - INFO-013 | LORAUD"
         },
         {
-          "id": "2026-12-02_14:00_FI3A_FI3CSAE5C01DATA",
-          "date": "2026-12-02",
-          "debut": "14:00",
-          "fin": "15:30",
-          "groupe": "FI3A",
-          "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-SAE5C01-DATA",
-          "salle": "INFO-002",
-          "profs": [
-            "Autonomie FI3C"
-          ],
-          "autonomie": false,
-          "brut": "FI3C-SAE5C01-DATA - INFO-002 | Autonomie FI3C"
-        },
-        {
           "id": "2026-12-02_14:00_FI3A_R5A08",
           "date": "2026-12-02",
           "debut": "14:00",
@@ -308,19 +284,17 @@
           "brut": "FI3A-R5A08-QDev - INFO-013 | BELAICHE"
         },
         {
-          "id": "2026-12-02_15:45_FI3A_FI3CSAE5C01DATA",
+          "id": "2026-12-02_14:00_FI3C_SAE5C01",
           "date": "2026-12-02",
-          "debut": "15:45",
-          "fin": "17:15",
-          "groupe": "FI3A",
+          "debut": "14:00",
+          "fin": "15:30",
+          "groupe": "FI3C",
           "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-SAE5C01-DATA",
+          "code": "SAE5C01",
+          "nom": "DATA",
           "salle": "INFO-002",
-          "profs": [
-            "Autonomie FI3C"
-          ],
-          "autonomie": false,
+          "profs": [],
+          "autonomie": true,
           "brut": "FI3C-SAE5C01-DATA - INFO-002 | Autonomie FI3C"
         },
         {
@@ -340,36 +314,34 @@
           "brut": "FI3A-R5A08-QDev - INFO-013 | BELAICHE"
         },
         {
-          "id": "2026-12-03_08:00_FI3A_FI3CR5C08IA",
+          "id": "2026-12-02_15:45_FI3C_SAE5C01",
+          "date": "2026-12-02",
+          "debut": "15:45",
+          "fin": "17:15",
+          "groupe": "FI3C",
+          "sousGroupe": null,
+          "code": "SAE5C01",
+          "nom": "DATA",
+          "salle": "INFO-002",
+          "profs": [],
+          "autonomie": true,
+          "brut": "FI3C-SAE5C01-DATA - INFO-002 | Autonomie FI3C"
+        },
+        {
+          "id": "2026-12-03_08:00_FI3C_R5C08",
           "date": "2026-12-03",
           "debut": "08:00",
           "fin": "09:30",
-          "groupe": "FI3A",
+          "groupe": "FI3C",
           "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-R5C08 IA",
+          "code": "R5C08",
+          "nom": "IA",
           "salle": "INFO-002",
           "profs": [
             "ATTAL"
           ],
           "autonomie": false,
           "brut": "FI3C-R5C08 IA - INFO-002 | ATTAL"
-        },
-        {
-          "id": "2026-12-03_09:45_FI3A_FI3CSAE5C01DATA",
-          "date": "2026-12-03",
-          "debut": "09:45",
-          "fin": "12:45",
-          "groupe": "FI3A",
-          "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-SAE5C01-DATA",
-          "salle": "INFO-002",
-          "profs": [
-            "Autonomie FI3C"
-          ],
-          "autonomie": false,
-          "brut": "FI3C-SAE5C01-DATA - INFO-002 | Autonomie FI3C"
         },
         {
           "id": "2026-12-03_09:45_FI3A1_R5A09",
@@ -404,19 +376,17 @@
           "brut": "FI3A-FI3A2-R5A09-VirtAv - INFO-013. - GIZZINI"
         },
         {
-          "id": "2026-12-03_14:00_FI3A_FI3CSAE5C01DATA",
+          "id": "2026-12-03_09:45_FI3C_SAE5C01",
           "date": "2026-12-03",
-          "debut": "14:00",
-          "fin": "17:00",
-          "groupe": "FI3A",
+          "debut": "09:45",
+          "fin": "12:45",
+          "groupe": "FI3C",
           "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-SAE5C01-DATA",
+          "code": "SAE5C01",
+          "nom": "DATA",
           "salle": "INFO-002",
-          "profs": [
-            "Autonomie FI3C"
-          ],
-          "autonomie": false,
+          "profs": [],
+          "autonomie": true,
           "brut": "FI3C-SAE5C01-DATA - INFO-002 | Autonomie FI3C"
         },
         {
@@ -437,6 +407,20 @@
           "brut": "FI3A-R5A08-QDev - INFO-013, | BELAICHE,CHIBANI"
         },
         {
+          "id": "2026-12-03_14:00_FI3C_SAE5C01",
+          "date": "2026-12-03",
+          "debut": "14:00",
+          "fin": "17:00",
+          "groupe": "FI3C",
+          "sousGroupe": null,
+          "code": "SAE5C01",
+          "nom": "DATA",
+          "salle": "INFO-002",
+          "profs": [],
+          "autonomie": true,
+          "brut": "FI3C-SAE5C01-DATA - INFO-002 | Autonomie FI3C"
+        },
+        {
           "id": "2026-12-04_08:45_FI3A_SAE5A01",
           "date": "2026-12-04",
           "debut": "08:45",
@@ -453,14 +437,14 @@
           "brut": "FI3A-SAE5A01-DEV - INFO-013 | CHIBANI"
         },
         {
-          "id": "2026-12-04_09:00_FI3A_FI3CR5C11OptimSys",
+          "id": "2026-12-04_09:00_FI3C_R5C11",
           "date": "2026-12-04",
           "debut": "09:00",
           "fin": "12:00",
-          "groupe": "FI3A",
+          "groupe": "FI3C",
           "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-R5C11 OptimSys",
+          "code": "R5C11",
+          "nom": "OptimSys",
           "salle": "INFO-002",
           "profs": [
             "DELECHELLE"
@@ -501,11 +485,11 @@
           "brut": "FI3A-R5A10 NouvBD - RT-AMPHI | CHIBANI"
         },
         {
-          "id": "2026-12-04_14:00_FI3A_R5A10NouvBD",
+          "id": "2026-12-04_14:00_FI3C_R5A10NouvBD",
           "date": "2026-12-04",
           "debut": "14:00",
           "fin": "15:30",
-          "groupe": "FI3A",
+          "groupe": "FI3C",
           "sousGroupe": null,
           "code": null,
           "nom": "R5A10 NouvBD",
@@ -531,14 +515,14 @@
           "brut": "FI3A-SAE5A01-DEV - INFO-013 | Autonomie FI3A"
         },
         {
-          "id": "2026-12-04_16:00_FI3A_FI3CSAE5C01DATA",
+          "id": "2026-12-04_16:00_FI3C_SAE5C01",
           "date": "2026-12-04",
           "debut": "16:00",
           "fin": "17:30",
-          "groupe": "FI3A",
+          "groupe": "FI3C",
           "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-SAE5C01-DATA",
+          "code": "SAE5C01",
+          "nom": "DATA",
           "salle": "INFO-002",
           "profs": [
             "CHIBANI"
@@ -567,36 +551,18 @@
           "brut": "FI3A-SAE5A01-DEV - INFO-002 | Autonomie FI3A"
         },
         {
-          "id": "2026-12-07_09:30_FI3A_FI3CSAE5C01DATA",
+          "id": "2026-12-07_09:30_FI3C_SAE5C01",
           "date": "2026-12-07",
           "debut": "09:30",
           "fin": "11:00",
-          "groupe": "FI3A",
+          "groupe": "FI3C",
           "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-SAE5C01-DATA",
+          "code": "SAE5C01",
+          "nom": "DATA",
           "salle": "INFO-002",
-          "profs": [
-            "Autonomie FI3C"
-          ],
-          "autonomie": false,
+          "profs": [],
+          "autonomie": true,
           "brut": "FI3C-SAE5C01-DATA - INFO-002. | Autonomie FI3C"
-        },
-        {
-          "id": "2026-12-07_11:15_FI3A_FI3CR5C07BigData",
-          "date": "2026-12-07",
-          "debut": "11:15",
-          "fin": "12:45",
-          "groupe": "FI3A",
-          "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-R5C07 BigData",
-          "salle": "INFO-013",
-          "profs": [
-            "DELECHELLE"
-          ],
-          "autonomie": false,
-          "brut": "FI3C-R5C07 BigData - INFO-013 | DELECHELLE"
         },
         {
           "id": "2026-12-07_11:15_FI3A_R5A05",
@@ -615,6 +581,22 @@
           "brut": "FI3A-R5A05-ProgAv - INFO-002 | BELAICHE"
         },
         {
+          "id": "2026-12-07_11:15_FI3C_R5C07",
+          "date": "2026-12-07",
+          "debut": "11:15",
+          "fin": "12:45",
+          "groupe": "FI3C",
+          "sousGroupe": null,
+          "code": "R5C07",
+          "nom": "BigData",
+          "salle": "INFO-013",
+          "profs": [
+            "DELECHELLE"
+          ],
+          "autonomie": false,
+          "brut": "FI3C-R5C07 BigData - INFO-013 | DELECHELLE"
+        },
+        {
           "id": "2026-12-07_14:00_FI3A_SAE5A01",
           "date": "2026-12-07",
           "debut": "14:00",
@@ -629,30 +611,14 @@
           "brut": "FI3A-SAE5A01-DEV - INFO-002 | Autonomie FI3A"
         },
         {
-          "id": "2026-12-07_14:00_FI3A_FI3CR5C08IA",
+          "id": "2026-12-07_14:00_FI3C_R5C08",
           "date": "2026-12-07",
           "debut": "14:00",
           "fin": "15:30",
-          "groupe": "FI3A",
+          "groupe": "FI3C",
           "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-R5C08 IA",
-          "salle": "INFO-013",
-          "profs": [
-            "ATTAL"
-          ],
-          "autonomie": false,
-          "brut": "FI3C-R5C08 IA - INFO-013 | ATTAL"
-        },
-        {
-          "id": "2026-12-07_15:45_FI3A_FI3CR5C08IA",
-          "date": "2026-12-07",
-          "debut": "15:45",
-          "fin": "18:45",
-          "groupe": "FI3A",
-          "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-R5C08 IA",
+          "code": "R5C08",
+          "nom": "IA",
           "salle": "INFO-013",
           "profs": [
             "ATTAL"
@@ -677,11 +643,43 @@
           "brut": "FI3A-R5A05-ProgAv - INFO-002 | BELAICHE"
         },
         {
+          "id": "2026-12-07_15:45_FI3C_R5C08",
+          "date": "2026-12-07",
+          "debut": "15:45",
+          "fin": "18:45",
+          "groupe": "FI3C",
+          "sousGroupe": null,
+          "code": "R5C08",
+          "nom": "IA",
+          "salle": "INFO-013",
+          "profs": [
+            "ATTAL"
+          ],
+          "autonomie": false,
+          "brut": "FI3C-R5C08 IA - INFO-013 | ATTAL"
+        },
+        {
           "id": "2026-12-08_09:00_FI3A_SalonSAE",
           "date": "2026-12-08",
           "debut": "09:00",
           "fin": "13:00",
           "groupe": "FI3A",
+          "sousGroupe": null,
+          "code": null,
+          "nom": "Salon SAÉ",
+          "salle": null,
+          "profs": [
+            "CHIBANI"
+          ],
+          "autonomie": false,
+          "brut": "Salon SAÉ - ! | CHIBANI"
+        },
+        {
+          "id": "2026-12-08_09:00_FI3C_SalonSAE",
+          "date": "2026-12-08",
+          "debut": "09:00",
+          "fin": "13:00",
+          "groupe": "FI3C",
           "sousGroupe": null,
           "code": null,
           "nom": "Salon SAÉ",
@@ -707,14 +705,14 @@
           "brut": "FI3A-SAE5A01-DEV - INFO-002 | Autonomie FI3A"
         },
         {
-          "id": "2026-12-08_14:00_FI3A_FI3CR5C11OptimSys",
+          "id": "2026-12-08_14:00_FI3C_R5C11",
           "date": "2026-12-08",
           "debut": "14:00",
           "fin": "15:30",
-          "groupe": "FI3A",
+          "groupe": "FI3C",
           "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-R5C11 OptimSys",
+          "code": "R5C11",
+          "nom": "OptimSys",
           "salle": "INFO-013",
           "profs": [
             "DELECHELLE"
@@ -723,36 +721,18 @@
           "brut": "FI3C-R5C11 OptimSys - INFO-013 | DELECHELLE"
         },
         {
-          "id": "2026-12-08_15:45_FI3A_FI3CSAE5C01DATA",
+          "id": "2026-12-08_15:45_FI3C_SAE5C01",
           "date": "2026-12-08",
           "debut": "15:45",
           "fin": "17:15",
-          "groupe": "FI3A",
+          "groupe": "FI3C",
           "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-SAE5C01-DATA",
+          "code": "SAE5C01",
+          "nom": "DATA",
           "salle": "INFO-013",
-          "profs": [
-            "Autonomie FI3C"
-          ],
-          "autonomie": false,
+          "profs": [],
+          "autonomie": true,
           "brut": "FI3C-SAE5C01-DATA - INFO-013 | Autonomie FI3C"
-        },
-        {
-          "id": "2026-12-09_09:30_FI3A_FI3CR5C07BigData",
-          "date": "2026-12-09",
-          "debut": "09:30",
-          "fin": "11:00",
-          "groupe": "FI3A",
-          "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-R5C07 BigData",
-          "salle": "INFO-013",
-          "profs": [
-            "DELECHELLE"
-          ],
-          "autonomie": false,
-          "brut": "FI3C-R5C07 BigData - INFO-013 | DELECHELLE"
         },
         {
           "id": "2026-12-09_09:30_FI3A_R5A02",
@@ -771,6 +751,22 @@
           "brut": "FI3A-R5A02-PPP - INFO-002 | BOUAOUNE"
         },
         {
+          "id": "2026-12-09_09:30_FI3C_R5C07",
+          "date": "2026-12-09",
+          "debut": "09:30",
+          "fin": "11:00",
+          "groupe": "FI3C",
+          "sousGroupe": null,
+          "code": "R5C07",
+          "nom": "BigData",
+          "salle": "INFO-013",
+          "profs": [
+            "DELECHELLE"
+          ],
+          "autonomie": false,
+          "brut": "FI3C-R5C07 BigData - INFO-013 | DELECHELLE"
+        },
+        {
           "id": "2026-12-09_11:15_FI3A2_R5A14",
           "date": "2026-12-09",
           "debut": "11:15",
@@ -787,14 +783,14 @@
           "brut": "FI3A-FI3A2-R5A14 Anglais - INFO-002 - MONGELLAZ"
         },
         {
-          "id": "2026-12-09_11:15_FI3A_FI3CR5C07BigData",
+          "id": "2026-12-09_11:15_FI3C_R5C07",
           "date": "2026-12-09",
           "debut": "11:15",
           "fin": "12:45",
-          "groupe": "FI3A",
+          "groupe": "FI3C",
           "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-R5C07 BigData",
+          "code": "R5C07",
+          "nom": "BigData",
           "salle": "INFO-013",
           "profs": [
             "DELECHELLE"
@@ -817,14 +813,14 @@
           "brut": "FI3A-SAE5A01-DEV - INFO-002 | Autonomie FI3A"
         },
         {
-          "id": "2026-12-09_14:00_FI3A_FI3CR5C11OptimSys",
+          "id": "2026-12-09_14:00_FI3C_R5C11",
           "date": "2026-12-09",
           "debut": "14:00",
           "fin": "17:00",
-          "groupe": "FI3A",
+          "groupe": "FI3C",
           "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-R5C11 OptimSys",
+          "code": "R5C11",
+          "nom": "OptimSys",
           "salle": "INFO-013",
           "profs": [
             "DELECHELLE"
@@ -849,19 +845,17 @@
           "brut": "FI3A-R5A08-QDev - INFO-002 | BELAICHE"
         },
         {
-          "id": "2026-12-10_09:30_FI3A_FI3CSAE5C01DATA",
+          "id": "2026-12-10_09:30_FI3C_SAE5C01",
           "date": "2026-12-10",
           "debut": "09:30",
           "fin": "11:00",
-          "groupe": "FI3A",
+          "groupe": "FI3C",
           "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-SAE5C01-DATA",
+          "code": "SAE5C01",
+          "nom": "DATA",
           "salle": "INFO-013",
-          "profs": [
-            "Autonomie FI3C"
-          ],
-          "autonomie": false,
+          "profs": [],
+          "autonomie": true,
           "brut": "FI3C-SAE5C01-DATA - INFO-013 | Autonomie FI3C"
         },
         {
@@ -881,22 +875,6 @@
           "brut": "FI3A-FI3A1-R5A14 Anglais - INFO-002 - MONGELLAZ"
         },
         {
-          "id": "2026-12-10_11:15_FI3A_FI3CFI3C1R5A14Anglais",
-          "date": "2026-12-10",
-          "debut": "11:15",
-          "fin": "12:45",
-          "groupe": "FI3A",
-          "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-FI3C1-R5A14 Anglais",
-          "salle": "INFO-013",
-          "profs": [
-            "MONGELLAZ"
-          ],
-          "autonomie": false,
-          "brut": "FI3C-FI3C1-R5A14 Anglais - INFO-013 - MONGELLAZ"
-        },
-        {
           "id": "2026-12-10_11:15_FI3A_R5A07",
           "date": "2026-12-10",
           "debut": "11:15",
@@ -913,20 +891,20 @@
           "brut": "FI3A-R5A07-AutoProd - INFO-002 | CHIBANI"
         },
         {
-          "id": "2026-12-10_14:00_FI3A_FI3CSAE5C01DATA",
+          "id": "2026-12-10_11:15_FI3C1_R5A14",
           "date": "2026-12-10",
-          "debut": "14:00",
-          "fin": "15:30",
-          "groupe": "FI3A",
-          "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-SAE5C01-DATA",
+          "debut": "11:15",
+          "fin": "12:45",
+          "groupe": "FI3C",
+          "sousGroupe": "FI3C1",
+          "code": "R5A14",
+          "nom": "Anglais",
           "salle": "INFO-013",
           "profs": [
-            "Autonomie FI3C"
+            "MONGELLAZ"
           ],
           "autonomie": false,
-          "brut": "FI3C-SAE5C01-DATA - INFO-013 | Autonomie FI3C"
+          "brut": "FI3C-FI3C1-R5A14 Anglais - INFO-013 - MONGELLAZ"
         },
         {
           "id": "2026-12-10_14:00_FI3A_R5A12",
@@ -945,14 +923,28 @@
           "brut": "FI3A-R5A12 ModelMath - INFO-002 | CARTIER"
         },
         {
-          "id": "2026-12-10_15:45_FI3A_FI3CFI3C2R5A14Anglais",
+          "id": "2026-12-10_14:00_FI3C_SAE5C01",
+          "date": "2026-12-10",
+          "debut": "14:00",
+          "fin": "15:30",
+          "groupe": "FI3C",
+          "sousGroupe": null,
+          "code": "SAE5C01",
+          "nom": "DATA",
+          "salle": "INFO-013",
+          "profs": [],
+          "autonomie": true,
+          "brut": "FI3C-SAE5C01-DATA - INFO-013 | Autonomie FI3C"
+        },
+        {
+          "id": "2026-12-10_15:45_FI3C2_R5A14",
           "date": "2026-12-10",
           "debut": "15:45",
           "fin": "17:15",
-          "groupe": "FI3A",
-          "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-FI3C2-R5A14 Anglais",
+          "groupe": "FI3C",
+          "sousGroupe": "FI3C2",
+          "code": "R5A14",
+          "nom": "Anglais",
           "salle": "INFO-013",
           "profs": [
             "MONGELLAZ"
@@ -961,19 +953,17 @@
           "brut": "FI3C-FI3C2-R5A14 Anglais - INFO-013 - MONGELLAZ"
         },
         {
-          "id": "2026-12-11_08:45_FI3A_FI3CSAE5C01DATA",
+          "id": "2026-12-11_08:45_FI3C_SAE5C01",
           "date": "2026-12-11",
           "debut": "08:45",
           "fin": "10:15",
-          "groupe": "FI3A",
+          "groupe": "FI3C",
           "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-SAE5C01-DATA",
+          "code": "SAE5C01",
+          "nom": "DATA",
           "salle": "INFO-002",
-          "profs": [
-            "Autonomie FI3C"
-          ],
-          "autonomie": false,
+          "profs": [],
+          "autonomie": true,
           "brut": "FI3C-SAE5C01-DATA - INFO-002. | Autonomie FI3C"
         },
         {
@@ -991,14 +981,14 @@
           "brut": "FI3A-SAE5A01-DEV - INFO-002 | Autonomie FI3A"
         },
         {
-          "id": "2026-12-11_10:30_FI3A_FI3CR5C02PPP",
+          "id": "2026-12-11_10:30_FI3C_R5C02",
           "date": "2026-12-11",
           "debut": "10:30",
           "fin": "12:00",
-          "groupe": "FI3A",
+          "groupe": "FI3C",
           "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-R5C02 PPP",
+          "code": "R5C02",
+          "nom": "PPP",
           "salle": "INFO-013",
           "profs": [
             "BOUAOUNE"
@@ -1021,19 +1011,17 @@
           "brut": "FI3A-SAE5A01-DEV - INFO-002 | Autonomie FI3A"
         },
         {
-          "id": "2026-12-11_14:00_FI3A_FI3CSAE5C01DATA",
+          "id": "2026-12-11_14:00_FI3C_SAE5C01",
           "date": "2026-12-11",
           "debut": "14:00",
           "fin": "17:00",
-          "groupe": "FI3A",
+          "groupe": "FI3C",
           "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-SAE5C01-DATA",
+          "code": "SAE5C01",
+          "nom": "DATA",
           "salle": "INFO-002",
-          "profs": [
-            "Autonomie FI3C"
-          ],
-          "autonomie": false,
+          "profs": [],
+          "autonomie": true,
           "brut": "FI3C-SAE5C01-DATA - INFO-002. | Autonomie FI3C"
         }
       ]
@@ -1042,22 +1030,6 @@
       "numero": 51,
       "lundi": "2026-12-14",
       "cours": [
-        {
-          "id": "2026-12-14_08:00_FI3A_FI3CR5C08IA",
-          "date": "2026-12-14",
-          "debut": "08:00",
-          "fin": "09:30",
-          "groupe": "FI3A",
-          "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-R5C08 IA",
-          "salle": "INFO-002",
-          "profs": [
-            "ATTAL"
-          ],
-          "autonomie": false,
-          "brut": "FI3C-R5C08 IA - INFO-002 | ATTAL"
-        },
         {
           "id": "2026-12-14_08:00_FI3A_R5A05",
           "date": "2026-12-14",
@@ -1073,6 +1045,22 @@
           ],
           "autonomie": false,
           "brut": "FI3A-R5A05-ProgAv - INFO-013 | BELAICHE"
+        },
+        {
+          "id": "2026-12-14_08:00_FI3C_R5C08",
+          "date": "2026-12-14",
+          "debut": "08:00",
+          "fin": "09:30",
+          "groupe": "FI3C",
+          "sousGroupe": null,
+          "code": "R5C08",
+          "nom": "IA",
+          "salle": "INFO-002",
+          "profs": [
+            "ATTAL"
+          ],
+          "autonomie": false,
+          "brut": "FI3C-R5C08 IA - INFO-002 | ATTAL"
         },
         {
           "id": "2026-12-14_09:30_FI3A_SAE5A01",
@@ -1103,35 +1091,17 @@
           "brut": "FI3A-SAE5A01-DEV - INFO-013 | Autonomie FI3A"
         },
         {
-          "id": "2026-12-14_11:15_FI3A_FI3CSAE5C01DATA",
+          "id": "2026-12-14_11:15_FI3C_SAE5C01",
           "date": "2026-12-14",
           "debut": "11:15",
           "fin": "12:45",
-          "groupe": "FI3A",
+          "groupe": "FI3C",
           "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-SAE5C01-DATA",
+          "code": "SAE5C01",
+          "nom": "DATA",
           "salle": "INFO-002",
-          "profs": [
-            "Autonomie FI3C"
-          ],
-          "autonomie": false,
-          "brut": "FI3C-SAE5C01-DATA - INFO-002 | Autonomie FI3C"
-        },
-        {
-          "id": "2026-12-14_14:00_FI3A_FI3CSAE5C01DATA",
-          "date": "2026-12-14",
-          "debut": "14:00",
-          "fin": "15:30",
-          "groupe": "FI3A",
-          "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-SAE5C01-DATA",
-          "salle": "INFO-002",
-          "profs": [
-            "Autonomie FI3C"
-          ],
-          "autonomie": false,
+          "profs": [],
+          "autonomie": true,
           "brut": "FI3C-SAE5C01-DATA - INFO-002 | Autonomie FI3C"
         },
         {
@@ -1151,6 +1121,20 @@
           "brut": "FI3A-R5A12 ModelMath - INFO-013 | CARTIER"
         },
         {
+          "id": "2026-12-14_14:00_FI3C_SAE5C01",
+          "date": "2026-12-14",
+          "debut": "14:00",
+          "fin": "15:30",
+          "groupe": "FI3C",
+          "sousGroupe": null,
+          "code": "SAE5C01",
+          "nom": "DATA",
+          "salle": "INFO-002",
+          "profs": [],
+          "autonomie": true,
+          "brut": "FI3C-SAE5C01-DATA - INFO-002 | Autonomie FI3C"
+        },
+        {
           "id": "2026-12-14_15:45_FI3A_R5A03",
           "date": "2026-12-14",
           "debut": "15:45",
@@ -1168,11 +1152,11 @@
           "brut": "FI3A-R5A03-COM - Evaluation - AMPHI CHIMIE | LORAUD"
         },
         {
-          "id": "2026-12-14_15:45_FI3A_R503Evaluation",
+          "id": "2026-12-14_15:45_FI3C_R503Evaluation",
           "date": "2026-12-14",
           "debut": "15:45",
           "fin": "17:15",
-          "groupe": "FI3A",
+          "groupe": "FI3C",
           "sousGroupe": null,
           "code": null,
           "nom": "R5.03 Evaluation",
@@ -1198,14 +1182,14 @@
           "brut": "FI3A-SAE5A01-DEV - INFO-013 | Autonomie FI3A"
         },
         {
-          "id": "2026-12-15_09:30_FI3A_FI3CR5C11OptimSys",
+          "id": "2026-12-15_09:30_FI3C_R5C11",
           "date": "2026-12-15",
           "debut": "09:30",
           "fin": "11:00",
-          "groupe": "FI3A",
+          "groupe": "FI3C",
           "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-R5C11 OptimSys",
+          "code": "R5C11",
+          "nom": "OptimSys",
           "salle": "INFO-002",
           "profs": [
             "DELECHELLE"
@@ -1219,6 +1203,23 @@
           "debut": "12:00",
           "fin": "14:00",
           "groupe": "FI3A",
+          "sousGroupe": null,
+          "code": null,
+          "nom": "Déjeuner Info",
+          "salle": null,
+          "profs": [
+            "ALCOLEI",
+            "CASTRO"
+          ],
+          "autonomie": false,
+          "brut": "Déjeuner Info - !, | ALCOLEI,CASTRO"
+        },
+        {
+          "id": "2026-12-15_12:00_FI3C_DejeunerInfo",
+          "date": "2026-12-15",
+          "debut": "12:00",
+          "fin": "14:00",
+          "groupe": "FI3C",
           "sousGroupe": null,
           "code": null,
           "nom": "Déjeuner Info",
@@ -1247,14 +1248,14 @@
           "brut": "FI3A-R5A07-AutoProd - INFO-013 | CHIBANI"
         },
         {
-          "id": "2026-12-15_14:00_FI3A_FI3CR5C07BigData",
+          "id": "2026-12-15_14:00_FI3C_R5C07",
           "date": "2026-12-15",
           "debut": "14:00",
           "fin": "15:30",
-          "groupe": "FI3A",
+          "groupe": "FI3C",
           "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-R5C07 BigData",
+          "code": "R5C07",
+          "nom": "BigData",
           "salle": "INFO-002",
           "profs": [
             "DELECHELLE"
@@ -1263,19 +1264,17 @@
           "brut": "FI3C-R5C07 BigData - INFO-002 | DELECHELLE"
         },
         {
-          "id": "2026-12-15_15:45_FI3A_FI3CSAE5C01DATA",
+          "id": "2026-12-15_15:45_FI3C_SAE5C01",
           "date": "2026-12-15",
           "debut": "15:45",
           "fin": "17:15",
-          "groupe": "FI3A",
+          "groupe": "FI3C",
           "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-SAE5C01-DATA",
+          "code": "SAE5C01",
+          "nom": "DATA",
           "salle": "INFO-002",
-          "profs": [
-            "Autonomie FI3C"
-          ],
-          "autonomie": false,
+          "profs": [],
+          "autonomie": true,
           "brut": "FI3C-SAE5C01-DATA - INFO-002 | Autonomie FI3C"
         },
         {
@@ -1295,22 +1294,6 @@
           "brut": "FI3A-R5A06-PMM - INFO-013 | BEGUE"
         },
         {
-          "id": "2026-12-16_09:30_FI3A_FI3CR5C07BigData",
-          "date": "2026-12-16",
-          "debut": "09:30",
-          "fin": "11:00",
-          "groupe": "FI3A",
-          "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-R5C07 BigData",
-          "salle": "INFO-002",
-          "profs": [
-            "DELECHELLE"
-          ],
-          "autonomie": false,
-          "brut": "FI3C-R5C07 BigData - INFO-002 | DELECHELLE"
-        },
-        {
           "id": "2026-12-16_09:30_FI3A_R5A05",
           "date": "2026-12-16",
           "debut": "09:30",
@@ -1327,6 +1310,22 @@
           "brut": "FI3A-R5A05-ProgAv - INFO-013 | BELAICHE"
         },
         {
+          "id": "2026-12-16_09:30_FI3C_R5C07",
+          "date": "2026-12-16",
+          "debut": "09:30",
+          "fin": "11:00",
+          "groupe": "FI3C",
+          "sousGroupe": null,
+          "code": "R5C07",
+          "nom": "BigData",
+          "salle": "INFO-002",
+          "profs": [
+            "DELECHELLE"
+          ],
+          "autonomie": false,
+          "brut": "FI3C-R5C07 BigData - INFO-002 | DELECHELLE"
+        },
+        {
           "id": "2026-12-16_11:15_FI3A_SAE5A01",
           "date": "2026-12-16",
           "debut": "11:15",
@@ -1341,14 +1340,14 @@
           "brut": "FI3A-SAE5A01-DEV - INFO-013 | Autonomie FI3A"
         },
         {
-          "id": "2026-12-16_11:15_FI3A_FI3CR5C07BigData",
+          "id": "2026-12-16_11:15_FI3C_R5C07",
           "date": "2026-12-16",
           "debut": "11:15",
           "fin": "12:45",
-          "groupe": "FI3A",
+          "groupe": "FI3C",
           "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-R5C07 BigData",
+          "code": "R5C07",
+          "nom": "BigData",
           "salle": "INFO-002",
           "profs": [
             "DELECHELLE"
@@ -1373,14 +1372,14 @@
           "brut": "FI3A-R5A14 Anglais - INFO-013 | MONGELLAZ"
         },
         {
-          "id": "2026-12-16_14:00_FI3A_FI3CR5C11OptimSys",
+          "id": "2026-12-16_14:00_FI3C_R5C11",
           "date": "2026-12-16",
           "debut": "14:00",
           "fin": "17:00",
-          "groupe": "FI3A",
+          "groupe": "FI3C",
           "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-R5C11 OptimSys",
+          "code": "R5C11",
+          "nom": "OptimSys",
           "salle": "INFO-002",
           "profs": [
             "DELECHELLE"
@@ -1405,19 +1404,17 @@
           "brut": "FI3A-R5A12 ModelMath - INFO-013 | CARTIER"
         },
         {
-          "id": "2026-12-17_09:30_FI3A_FI3CSAE5C01DATA",
+          "id": "2026-12-17_09:30_FI3C_SAE5C01",
           "date": "2026-12-17",
           "debut": "09:30",
           "fin": "11:00",
-          "groupe": "FI3A",
+          "groupe": "FI3C",
           "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-SAE5C01-DATA",
+          "code": "SAE5C01",
+          "nom": "DATA",
           "salle": "INFO-002",
-          "profs": [
-            "Autonomie FI3C"
-          ],
-          "autonomie": false,
+          "profs": [],
+          "autonomie": true,
           "brut": "FI3C-SAE5C01-DATA - INFO-002 | Autonomie FI3C"
         },
         {
@@ -1453,36 +1450,20 @@
           "brut": "FI3A-FI3A2-R5A08-QDev - INFO-013. - CHIBANI"
         },
         {
-          "id": "2026-12-17_11:15_FI3A_FI3CR5C08IA",
+          "id": "2026-12-17_11:15_FI3C_R5C08",
           "date": "2026-12-17",
           "debut": "11:15",
           "fin": "12:45",
-          "groupe": "FI3A",
+          "groupe": "FI3C",
           "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-R5C08 IA",
+          "code": "R5C08",
+          "nom": "IA",
           "salle": "INFO-002",
           "profs": [
             "ATTAL"
           ],
           "autonomie": false,
           "brut": "FI3C-R5C08 IA - INFO-002 | ATTAL"
-        },
-        {
-          "id": "2026-12-17_14:00_FI3A_FI3CR5C12Anglais",
-          "date": "2026-12-17",
-          "debut": "14:00",
-          "fin": "15:30",
-          "groupe": "FI3A",
-          "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-R5C12 Anglais",
-          "salle": "INFO-002",
-          "profs": [
-            "MONGELLAZ"
-          ],
-          "autonomie": false,
-          "brut": "FI3C-R5C12 Anglais - INFO-002 | MONGELLAZ"
         },
         {
           "id": "2026-12-17_14:00_FI3A_R5A05",
@@ -1501,6 +1482,22 @@
           "brut": "FI3A-R5A05-ProgAv - INFO-013 | BELAICHE"
         },
         {
+          "id": "2026-12-17_14:00_FI3C_R5C12",
+          "date": "2026-12-17",
+          "debut": "14:00",
+          "fin": "15:30",
+          "groupe": "FI3C",
+          "sousGroupe": null,
+          "code": "R5C12",
+          "nom": "Anglais",
+          "salle": "INFO-002",
+          "profs": [
+            "MONGELLAZ"
+          ],
+          "autonomie": false,
+          "brut": "FI3C-R5C12 Anglais - INFO-002 | MONGELLAZ"
+        },
+        {
           "id": "2026-12-18_08:45_FI3A_SAE5A01",
           "date": "2026-12-18",
           "debut": "08:45",
@@ -1515,19 +1512,17 @@
           "brut": "FI3A-SAE5A01-DEV - INFO-013 | Autonomie FI3A"
         },
         {
-          "id": "2026-12-18_08:45_FI3A_FI3CSAE5C01DATA",
+          "id": "2026-12-18_08:45_FI3C_SAE5C01",
           "date": "2026-12-18",
           "debut": "08:45",
           "fin": "10:15",
-          "groupe": "FI3A",
+          "groupe": "FI3C",
           "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-SAE5C01-DATA",
+          "code": "SAE5C01",
+          "nom": "DATA",
           "salle": "INFO-002",
-          "profs": [
-            "Autonomie FI3C"
-          ],
-          "autonomie": false,
+          "profs": [],
+          "autonomie": true,
           "brut": "FI3C-SAE5C01-DATA - INFO-002 | Autonomie FI3C"
         },
         {
@@ -1545,19 +1540,17 @@
           "brut": "FI3A-SAE5A01-DEV - INFO-013 | Autonomie FI3A"
         },
         {
-          "id": "2026-12-18_10:30_FI3A_FI3CSAE5C01DATA",
+          "id": "2026-12-18_10:30_FI3C_SAE5C01",
           "date": "2026-12-18",
           "debut": "10:30",
           "fin": "12:00",
-          "groupe": "FI3A",
+          "groupe": "FI3C",
           "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-SAE5C01-DATA",
+          "code": "SAE5C01",
+          "nom": "DATA",
           "salle": "INFO-002",
-          "profs": [
-            "Autonomie FI3C"
-          ],
-          "autonomie": false,
+          "profs": [],
+          "autonomie": true,
           "brut": "FI3C-SAE5C01-DATA - INFO-002 | Autonomie FI3C"
         }
       ]
@@ -1599,36 +1592,20 @@
           "brut": "FI3A-R5A04-QAlgo - INFO-013 | BELAICHE"
         },
         {
-          "id": "2027-01-04_11:15_FI3A_FI3CFI3C1R5C12Anglais",
+          "id": "2027-01-04_11:15_FI3C1_R5C12",
           "date": "2027-01-04",
           "debut": "11:15",
           "fin": "12:45",
-          "groupe": "FI3A",
-          "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-FI3C1-R5C12 Anglais",
+          "groupe": "FI3C",
+          "sousGroupe": "FI3C1",
+          "code": "R5C12",
+          "nom": "Anglais",
           "salle": "INFO-002",
           "profs": [
             "MONGELLAZ"
           ],
           "autonomie": false,
           "brut": "FI3C-FI3C1-R5C12 Anglais - INFO-002 - MONGELLAZ"
-        },
-        {
-          "id": "2027-01-04_14:00_FI3A_FI3CR5C07BigData",
-          "date": "2027-01-04",
-          "debut": "14:00",
-          "fin": "15:30",
-          "groupe": "FI3A",
-          "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-R5C07 BigData",
-          "salle": "INFO-002",
-          "profs": [
-            "DELECHELLE"
-          ],
-          "autonomie": false,
-          "brut": "FI3C-R5C07 BigData - INFO-002 | DELECHELLE"
         },
         {
           "id": "2027-01-04_14:00_FI3A_R5A05",
@@ -1647,20 +1624,20 @@
           "brut": "FI3A-R5A05-ProgAv - INFO-013 | BELAICHE"
         },
         {
-          "id": "2027-01-04_15:45_FI3A_FI3CSAE5C01DATA",
+          "id": "2027-01-04_14:00_FI3C_R5C07",
           "date": "2027-01-04",
-          "debut": "15:45",
-          "fin": "17:15",
-          "groupe": "FI3A",
+          "debut": "14:00",
+          "fin": "15:30",
+          "groupe": "FI3C",
           "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-SAE5C01-DATA",
+          "code": "R5C07",
+          "nom": "BigData",
           "salle": "INFO-002",
           "profs": [
-            "Autonomie FI3C"
+            "DELECHELLE"
           ],
           "autonomie": false,
-          "brut": "FI3C-SAE5C01-DATA - INFO-002 | Autonomie FI3C"
+          "brut": "FI3C-R5C07 BigData - INFO-002 | DELECHELLE"
         },
         {
           "id": "2027-01-04_15:45_FI3A_R5A05",
@@ -1679,6 +1656,20 @@
           "brut": "FI3A-R5A05-ProgAv - INFO-013 | BELAICHE"
         },
         {
+          "id": "2027-01-04_15:45_FI3C_SAE5C01",
+          "date": "2027-01-04",
+          "debut": "15:45",
+          "fin": "17:15",
+          "groupe": "FI3C",
+          "sousGroupe": null,
+          "code": "SAE5C01",
+          "nom": "DATA",
+          "salle": "INFO-002",
+          "profs": [],
+          "autonomie": true,
+          "brut": "FI3C-SAE5C01-DATA - INFO-002 | Autonomie FI3C"
+        },
+        {
           "id": "2027-01-05_09:30_FI3A_SAE5A01",
           "date": "2027-01-05",
           "debut": "09:30",
@@ -1693,14 +1684,14 @@
           "brut": "FI3A-SAE5A01-DEV - INFO-013 | Autonomie FI3A"
         },
         {
-          "id": "2027-01-05_09:30_FI3A_FI3CR5C07BigData",
+          "id": "2027-01-05_09:30_FI3C_R5C07",
           "date": "2027-01-05",
           "debut": "09:30",
           "fin": "11:00",
-          "groupe": "FI3A",
+          "groupe": "FI3C",
           "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-R5C07 BigData",
+          "code": "R5C07",
+          "nom": "BigData",
           "salle": "INFO-002",
           "profs": [
             "DELECHELLE"
@@ -1723,19 +1714,17 @@
           "brut": "FI3A-SAE5A01-DEV - INFO-013 | Autonomie FI3A"
         },
         {
-          "id": "2027-01-05_11:15_FI3A_FI3CSAE5C01DATA",
+          "id": "2027-01-05_11:15_FI3C_SAE5C01",
           "date": "2027-01-05",
           "debut": "11:15",
           "fin": "12:45",
-          "groupe": "FI3A",
+          "groupe": "FI3C",
           "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-SAE5C01-DATA",
+          "code": "SAE5C01",
+          "nom": "DATA",
           "salle": "INFO-002",
-          "profs": [
-            "Autonomie FI3C"
-          ],
-          "autonomie": false,
+          "profs": [],
+          "autonomie": true,
           "brut": "FI3C-SAE5C01-DATA - INFO-002 | Autonomie FI3C"
         },
         {
@@ -1786,14 +1775,14 @@
           "brut": "FI3A-R5A04-QAlgo - Evaluation - INFO-013 | BELAICHE"
         },
         {
-          "id": "2027-01-06_11:15_FI3A_FI3CR5C06ExpBD",
+          "id": "2027-01-06_11:15_FI3C_R5C06",
           "date": "2027-01-06",
           "debut": "11:15",
           "fin": "12:45",
-          "groupe": "FI3A",
+          "groupe": "FI3C",
           "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-R5C06 ExpBD",
+          "code": "R5C06",
+          "nom": "ExpBD",
           "salle": "INFO-002",
           "profs": [
             "ALCOLEI"
@@ -1818,14 +1807,14 @@
           "brut": "FI3A-FI3A1-R5A14 Anglais - INFO-013 - MONGELLAZ"
         },
         {
-          "id": "2027-01-06_14:00_FI3A_FI3CR5C06ExpBD",
+          "id": "2027-01-06_14:00_FI3C_R5C06",
           "date": "2027-01-06",
           "debut": "14:00",
           "fin": "15:30",
-          "groupe": "FI3A",
+          "groupe": "FI3C",
           "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-R5C06 ExpBD",
+          "code": "R5C06",
+          "nom": "ExpBD",
           "salle": "INFO-002",
           "profs": [
             "ALCOLEI"
@@ -1834,14 +1823,14 @@
           "brut": "FI3C-R5C06 ExpBD - INFO-002 | ALCOLEI"
         },
         {
-          "id": "2027-01-06_15:45_FI3A_FI3CFI3C2R5C12Anglais",
+          "id": "2027-01-06_15:45_FI3C2_R5C12",
           "date": "2027-01-06",
           "debut": "15:45",
           "fin": "17:15",
-          "groupe": "FI3A",
-          "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-FI3C2-R5C12 Anglais",
+          "groupe": "FI3C",
+          "sousGroupe": "FI3C2",
+          "code": "R5C12",
+          "nom": "Anglais",
           "salle": "INFO-002",
           "profs": [
             "MONGELLAZ"
@@ -1850,14 +1839,14 @@
           "brut": "FI3C-FI3C2-R5C12 Anglais - INFO-002 - MONGELLAZ"
         },
         {
-          "id": "2027-01-07_09:30_FI3A_FI3CR5C08IA",
+          "id": "2027-01-07_09:30_FI3C_R5C08",
           "date": "2027-01-07",
           "debut": "09:30",
           "fin": "11:00",
-          "groupe": "FI3A",
+          "groupe": "FI3C",
           "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-R5C08 IA",
+          "code": "R5C08",
+          "nom": "IA",
           "salle": "INFO-002",
           "profs": [
             "ATTAL"
@@ -1882,14 +1871,14 @@
           "brut": "FI3A-R5A05-ProgAv - INFO-013 | BELAICHE"
         },
         {
-          "id": "2027-01-07_11:15_FI3A_FI3CR5C08IA",
+          "id": "2027-01-07_11:15_FI3C_R5C08",
           "date": "2027-01-07",
           "debut": "11:15",
           "fin": "12:45",
-          "groupe": "FI3A",
+          "groupe": "FI3C",
           "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-R5C08 IA",
+          "code": "R5C08",
+          "nom": "IA",
           "salle": "INFO-002",
           "profs": [
             "ATTAL"
@@ -1912,19 +1901,17 @@
           "brut": "FI3A-SAE5A01-DEV - INFO-013 | Autonomie FI3A"
         },
         {
-          "id": "2027-01-07_14:00_FI3A_FI3CSAE5C01DATA",
+          "id": "2027-01-07_14:00_FI3C_SAE5C01",
           "date": "2027-01-07",
           "debut": "14:00",
           "fin": "15:30",
-          "groupe": "FI3A",
+          "groupe": "FI3C",
           "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-SAE5C01-DATA",
+          "code": "SAE5C01",
+          "nom": "DATA",
           "salle": "INFO-002",
-          "profs": [
-            "Autonomie FI3C"
-          ],
-          "autonomie": false,
+          "profs": [],
+          "autonomie": true,
           "brut": "FI3C-SAE5C01-DATA - INFO-002 | Autonomie FI3C"
         },
         {
@@ -1972,35 +1959,17 @@
           "brut": "FI3A-SAE5A01-DEV - INFO-013 | Autonomie FI3A"
         },
         {
-          "id": "2027-01-08_10:30_FI3A_FI3CSAE5C01DATA",
+          "id": "2027-01-08_10:30_FI3C_SAE5C01",
           "date": "2027-01-08",
           "debut": "10:30",
           "fin": "12:00",
-          "groupe": "FI3A",
+          "groupe": "FI3C",
           "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-SAE5C01-DATA",
+          "code": "SAE5C01",
+          "nom": "DATA",
           "salle": "INFO-002",
-          "profs": [
-            "Autonomie FI3C"
-          ],
-          "autonomie": false,
-          "brut": "FI3C-SAE5C01-DATA - INFO-002 | Autonomie FI3C"
-        },
-        {
-          "id": "2027-01-08_14:00_FI3A_FI3CSAE5C01DATA",
-          "date": "2027-01-08",
-          "debut": "14:00",
-          "fin": "15:30",
-          "groupe": "FI3A",
-          "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-SAE5C01-DATA",
-          "salle": "INFO-002",
-          "profs": [
-            "Autonomie FI3C"
-          ],
-          "autonomie": false,
+          "profs": [],
+          "autonomie": true,
           "brut": "FI3C-SAE5C01-DATA - INFO-002 | Autonomie FI3C"
         },
         {
@@ -2020,6 +1989,20 @@
           "brut": "FI3A-R5A12 ModelMath - INFO-013 | CARTIER"
         },
         {
+          "id": "2027-01-08_14:00_FI3C_SAE5C01",
+          "date": "2027-01-08",
+          "debut": "14:00",
+          "fin": "15:30",
+          "groupe": "FI3C",
+          "sousGroupe": null,
+          "code": "SAE5C01",
+          "nom": "DATA",
+          "salle": "INFO-002",
+          "profs": [],
+          "autonomie": true,
+          "brut": "FI3C-SAE5C01-DATA - INFO-002 | Autonomie FI3C"
+        },
+        {
           "id": "2027-01-08_15:45_FI3A2_R5A14",
           "date": "2027-01-08",
           "debut": "15:45",
@@ -2036,19 +2019,17 @@
           "brut": "FI3A-FI3A2-R5A14 Anglais - INFO-013 - MONGELLAZ"
         },
         {
-          "id": "2027-01-08_15:45_FI3A_FI3CSAE5C01DATA",
+          "id": "2027-01-08_15:45_FI3C_SAE5C01",
           "date": "2027-01-08",
           "debut": "15:45",
           "fin": "17:15",
-          "groupe": "FI3A",
+          "groupe": "FI3C",
           "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-SAE5C01-DATA",
+          "code": "SAE5C01",
+          "nom": "DATA",
           "salle": "INFO-002",
-          "profs": [
-            "Autonomie FI3C"
-          ],
-          "autonomie": false,
+          "profs": [],
+          "autonomie": true,
           "brut": "FI3C-SAE5C01-DATA - INFO-002 | Autonomie FI3C"
         }
       ]
@@ -2072,36 +2053,20 @@
           "brut": "FI3A-SAE5A01-DEV - INFO-013 | Autonomie FI3A"
         },
         {
-          "id": "2027-01-11_09:30_FI3A_FI3CR5C07BigData",
+          "id": "2027-01-11_09:30_FI3C_R5C07",
           "date": "2027-01-11",
           "debut": "09:30",
           "fin": "11:00",
-          "groupe": "FI3A",
+          "groupe": "FI3C",
           "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-R5C07 BigData",
+          "code": "R5C07",
+          "nom": "BigData",
           "salle": "INFO-002",
           "profs": [
             "DELECHELLE"
           ],
           "autonomie": false,
           "brut": "FI3C-R5C07 BigData - INFO-002 | DELECHELLE"
-        },
-        {
-          "id": "2027-01-11_11:15_FI3A_FI3CSAE5C01DATA",
-          "date": "2027-01-11",
-          "debut": "11:15",
-          "fin": "12:45",
-          "groupe": "FI3A",
-          "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-SAE5C01-DATA",
-          "salle": "INFO-002",
-          "profs": [
-            "Autonomie FI3C"
-          ],
-          "autonomie": false,
-          "brut": "FI3C-SAE5C01-DATA - INFO-002 | Autonomie FI3C"
         },
         {
           "id": "2027-01-11_11:15_FI3A_R5A05",
@@ -2120,6 +2085,20 @@
           "brut": "FI3A-R5A05-ProgAv - INFO-013 | BELAICHE"
         },
         {
+          "id": "2027-01-11_11:15_FI3C_SAE5C01",
+          "date": "2027-01-11",
+          "debut": "11:15",
+          "fin": "12:45",
+          "groupe": "FI3C",
+          "sousGroupe": null,
+          "code": "SAE5C01",
+          "nom": "DATA",
+          "salle": "INFO-002",
+          "profs": [],
+          "autonomie": true,
+          "brut": "FI3C-SAE5C01-DATA - INFO-002 | Autonomie FI3C"
+        },
+        {
           "id": "2027-01-11_14:00_FI3A_SAE5A01",
           "date": "2027-01-11",
           "debut": "14:00",
@@ -2134,14 +2113,14 @@
           "brut": "FI3A-SAE5A01-DEV - INFO-002 | Autonomie FI3A"
         },
         {
-          "id": "2027-01-11_14:00_FI3A_FI3CR5C08IA",
+          "id": "2027-01-11_14:00_FI3C_R5C08",
           "date": "2027-01-11",
           "debut": "14:00",
           "fin": "15:30",
-          "groupe": "FI3A",
+          "groupe": "FI3C",
           "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-R5C08 IA",
+          "code": "R5C08",
+          "nom": "IA",
           "salle": "INFO-013",
           "profs": [
             "ATTAL"
@@ -2150,19 +2129,17 @@
           "brut": "FI3C-R5C08 IA - INFO-013 | ATTAL"
         },
         {
-          "id": "2027-01-12_09:30_FI3A_FI3CSAE5C01DATA",
+          "id": "2027-01-12_09:30_FI3C_SAE5C01",
           "date": "2027-01-12",
           "debut": "09:30",
           "fin": "11:00",
-          "groupe": "FI3A",
+          "groupe": "FI3C",
           "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-SAE5C01-DATA",
+          "code": "SAE5C01",
+          "nom": "DATA",
           "salle": "INFO-002",
-          "profs": [
-            "Autonomie FI3C"
-          ],
-          "autonomie": false,
+          "profs": [],
+          "autonomie": true,
           "brut": "FI3C-SAE5C01-DATA - INFO-002 | Autonomie FI3C"
         },
         {
@@ -2183,19 +2160,17 @@
           "brut": "FI3A-R5A02-PPP - Evaluation - INFO-013 | BOUAOUNE"
         },
         {
-          "id": "2027-01-12_11:15_FI3A_FI3CSAE5C01DATA",
+          "id": "2027-01-12_11:15_FI3C_SAE5C01",
           "date": "2027-01-12",
           "debut": "11:15",
           "fin": "12:45",
-          "groupe": "FI3A",
+          "groupe": "FI3C",
           "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-SAE5C01-DATA",
+          "code": "SAE5C01",
+          "nom": "DATA",
           "salle": "INFO-002",
-          "profs": [
-            "Autonomie FI3C"
-          ],
-          "autonomie": false,
+          "profs": [],
+          "autonomie": true,
           "brut": "FI3C-SAE5C01-DATA - INFO-002 | Autonomie FI3C"
         },
         {
@@ -2213,19 +2188,17 @@
           "brut": "FI3A-SAE5A01-DEV - INFO-002 | Autonomie FI3A"
         },
         {
-          "id": "2027-01-12_14:00_FI3A_FI3CSAE5C01DATA",
+          "id": "2027-01-12_14:00_FI3C_SAE5C01",
           "date": "2027-01-12",
           "debut": "14:00",
           "fin": "15:30",
-          "groupe": "FI3A",
+          "groupe": "FI3C",
           "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-SAE5C01-DATA",
+          "code": "SAE5C01",
+          "nom": "DATA",
           "salle": "INFO-002",
-          "profs": [
-            "Autonomie FI3C"
-          ],
-          "autonomie": false,
+          "profs": [],
+          "autonomie": true,
           "brut": "FI3C-SAE5C01-DATA - INFO-002. | Autonomie FI3C"
         },
         {
@@ -2243,14 +2216,14 @@
           "brut": "FI3A-SAE5A01-DEV - INFO-013 | Autonomie FI3A"
         },
         {
-          "id": "2027-01-12_15:45_FI3A_FI3CR5C07BigData",
+          "id": "2027-01-12_15:45_FI3C_R5C07",
           "date": "2027-01-12",
           "debut": "15:45",
           "fin": "17:15",
-          "groupe": "FI3A",
+          "groupe": "FI3C",
           "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-R5C07 BigData",
+          "code": "R5C07",
+          "nom": "BigData",
           "salle": "INFO-002",
           "profs": [
             "DELECHELLE"
@@ -2275,14 +2248,14 @@
           "brut": "FI3A-R5A05-ProgAv - INFO-013 | BELAICHE"
         },
         {
-          "id": "2027-01-13_09:45_FI3A_FI3CR5C02PPP",
+          "id": "2027-01-13_09:45_FI3C_R5C02",
           "date": "2027-01-13",
           "debut": "09:45",
           "fin": "12:45",
-          "groupe": "FI3A",
+          "groupe": "FI3C",
           "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-R5C02 PPP",
+          "code": "R5C02",
+          "nom": "PPP",
           "salle": "Evaluation",
           "profs": [
             "INFO-002",
@@ -2306,22 +2279,6 @@
           "brut": "FI3A-SAE5A01-DEV - INFO-013 | Autonomie FI3A"
         },
         {
-          "id": "2027-01-13_14:00_FI3A_FI3CSAE5C01DATA",
-          "date": "2027-01-13",
-          "debut": "14:00",
-          "fin": "15:30",
-          "groupe": "FI3A",
-          "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-SAE5C01-DATA",
-          "salle": "INFO-002",
-          "profs": [
-            "Autonomie FI3C"
-          ],
-          "autonomie": false,
-          "brut": "FI3C-SAE5C01-DATA - INFO-002 | Autonomie FI3C"
-        },
-        {
           "id": "2027-01-13_14:00_FI3A_R5A05",
           "date": "2027-01-13",
           "debut": "14:00",
@@ -2338,19 +2295,31 @@
           "brut": "FI3A-R5A05-ProgAv - INFO-013 | BELAICHE"
         },
         {
-          "id": "2027-01-13_15:45_FI3A_FI3CSAE5C01DATA",
+          "id": "2027-01-13_14:00_FI3C_SAE5C01",
+          "date": "2027-01-13",
+          "debut": "14:00",
+          "fin": "15:30",
+          "groupe": "FI3C",
+          "sousGroupe": null,
+          "code": "SAE5C01",
+          "nom": "DATA",
+          "salle": "INFO-002",
+          "profs": [],
+          "autonomie": true,
+          "brut": "FI3C-SAE5C01-DATA - INFO-002 | Autonomie FI3C"
+        },
+        {
+          "id": "2027-01-13_15:45_FI3C_SAE5C01",
           "date": "2027-01-13",
           "debut": "15:45",
           "fin": "17:15",
-          "groupe": "FI3A",
+          "groupe": "FI3C",
           "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-SAE5C01-DATA",
+          "code": "SAE5C01",
+          "nom": "DATA",
           "salle": "INFO-002",
-          "profs": [
-            "Autonomie FI3C"
-          ],
-          "autonomie": false,
+          "profs": [],
+          "autonomie": true,
           "brut": "FI3C-SAE5C01-DATA - INFO-002 | Autonomie FI3C"
         },
         {
@@ -2370,14 +2339,14 @@
           "brut": "FI3A-R5A07-AutoProd - INFO-013 | CHIBANI"
         },
         {
-          "id": "2027-01-14_09:45_FI3A_FI3CR5C07BigData",
+          "id": "2027-01-14_09:45_FI3C_R5C07",
           "date": "2027-01-14",
           "debut": "09:45",
           "fin": "12:45",
-          "groupe": "FI3A",
+          "groupe": "FI3C",
           "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-R5C07 BigData",
+          "code": "R5C07",
+          "nom": "BigData",
           "salle": "INFO-002",
           "profs": [
             "DELECHELLE"
@@ -2402,22 +2371,6 @@
           "brut": "FI3A-R5A12 ModelMath - INFO-013 | CARTIER"
         },
         {
-          "id": "2027-01-14_14:00_FI3A_FI3CSAE5C01DATA",
-          "date": "2027-01-14",
-          "debut": "14:00",
-          "fin": "15:30",
-          "groupe": "FI3A",
-          "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-SAE5C01-DATA",
-          "salle": "INFO-002",
-          "profs": [
-            "Autonomie FI3C"
-          ],
-          "autonomie": false,
-          "brut": "FI3C-SAE5C01-DATA - INFO-002 | Autonomie FI3C"
-        },
-        {
           "id": "2027-01-14_14:00_FI3A_R5A12",
           "date": "2027-01-14",
           "debut": "14:00",
@@ -2434,6 +2387,20 @@
           "brut": "FI3A-R5A12 ModelMath - INFO-013 | CARTIER"
         },
         {
+          "id": "2027-01-14_14:00_FI3C_SAE5C01",
+          "date": "2027-01-14",
+          "debut": "14:00",
+          "fin": "15:30",
+          "groupe": "FI3C",
+          "sousGroupe": null,
+          "code": "SAE5C01",
+          "nom": "DATA",
+          "salle": "INFO-002",
+          "profs": [],
+          "autonomie": true,
+          "brut": "FI3C-SAE5C01-DATA - INFO-002 | Autonomie FI3C"
+        },
+        {
           "id": "2027-01-14_15:45_FI3A_SAE5A01",
           "date": "2027-01-14",
           "debut": "15:45",
@@ -2448,14 +2415,14 @@
           "brut": "FI3A-SAE5A01-DEV - INFO-013 | Autonomie FI3A"
         },
         {
-          "id": "2027-01-15_08:45_FI3A_FI3CR5C06ExpBD",
+          "id": "2027-01-15_08:45_FI3C_R5C06",
           "date": "2027-01-15",
           "debut": "08:45",
           "fin": "10:15",
-          "groupe": "FI3A",
+          "groupe": "FI3C",
           "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-R5C06 ExpBD",
+          "code": "R5C06",
+          "nom": "ExpBD",
           "salle": "Evaluation",
           "profs": [
             "INFO-002",
@@ -2479,36 +2446,18 @@
           "brut": "FI3A-SAE5A01-DEV - INFO-013 | Autonomie FI3A"
         },
         {
-          "id": "2027-01-15_10:30_FI3A_FI3CSAE5C01DATA",
+          "id": "2027-01-15_10:30_FI3C_SAE5C01",
           "date": "2027-01-15",
           "debut": "10:30",
           "fin": "12:00",
-          "groupe": "FI3A",
+          "groupe": "FI3C",
           "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-SAE5C01-DATA",
+          "code": "SAE5C01",
+          "nom": "DATA",
           "salle": "INFO-002",
-          "profs": [
-            "Autonomie FI3C"
-          ],
-          "autonomie": false,
+          "profs": [],
+          "autonomie": true,
           "brut": "FI3C-SAE5C01-DATA - INFO-002 | Autonomie FI3C"
-        },
-        {
-          "id": "2027-01-15_14:00_FI3A_FI3CR5C12Anglais",
-          "date": "2027-01-15",
-          "debut": "14:00",
-          "fin": "15:30",
-          "groupe": "FI3A",
-          "sousGroupe": null,
-          "code": null,
-          "nom": "FI3C-R5C12 Anglais",
-          "salle": "INFO-002",
-          "profs": [
-            "MONGELLAZ"
-          ],
-          "autonomie": false,
-          "brut": "FI3C-R5C12 Anglais - INFO-002 | MONGELLAZ"
         },
         {
           "id": "2027-01-15_14:00_FI3A_SAE5A01",
@@ -2523,6 +2472,22 @@
           "profs": [],
           "autonomie": true,
           "brut": "FI3A-SAE5A01-DEV - INFO-013 | Autonomie FI3A"
+        },
+        {
+          "id": "2027-01-15_14:00_FI3C_R5C12",
+          "date": "2027-01-15",
+          "debut": "14:00",
+          "fin": "15:30",
+          "groupe": "FI3C",
+          "sousGroupe": null,
+          "code": "R5C12",
+          "nom": "Anglais",
+          "salle": "INFO-002",
+          "profs": [
+            "MONGELLAZ"
+          ],
+          "autonomie": false,
+          "brut": "FI3C-R5C12 Anglais - INFO-002 | MONGELLAZ"
         },
         {
           "id": "2027-01-15_15:45_FI3A_R5A14",
