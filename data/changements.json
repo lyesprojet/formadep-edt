@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "entrees": [
+    {
+      "detecteLe": "2026-12-04T08:16:30.587Z",
+      "changements": [
+        {
+          "type": "salle",
+          "groupe": "FI3C",
+          "sousGroupe": null,
+          "avant": {
+            "id": "2026-12-04_09:00_FI3C_R5C11",
+            "date": "2026-12-04",
+            "debut": "09:00",
+            "fin": "12:00",
+            "groupe": "FI3C",
+            "sousGroupe": null,
+            "code": "R5C11",
+            "nom": "OptimSys",
+            "salle": "INFO-002",
+            "profs": [
+              "DELECHELLE"
+            ],
+            "autonomie": false,
+            "brut": "FI3C-R5C11 OptimSys - INFO-002 | DELECHELLE"
+          },
+          "apres": {
+            "id": "2026-12-04_09:00_FI3C_R5C11",
+            "date": "2026-12-04",
+            "debut": "09:00",
+            "fin": "12:00",
+            "groupe": "FI3C",
+            "sousGroupe": null,
+            "code": "R5C11",
+            "nom": "OptimSys",
+            "salle": "INFO-019",
+            "profs": [
+              "DELECHELLE"
+            ],
+            "autonomie": false,
+            "brut": "FI3C-R5C11 OptimSys - INFO-019 | DELECHELLE"
+          },
+          "titre": "Salle modifiée",
+          "message": "Ven. 4 déc. 09h00, OptimSys : INFO-002 → INFO-019"
+        }
+      ]
+    }
+  ]
+}

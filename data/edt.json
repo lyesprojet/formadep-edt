@@ -1,7 +1,7 @@
 {
   "version": 1,
   "promo": "FI3",
-  "genereLe": "2026-12-04T00:01:08.942Z",
+  "genereLe": "2026-12-04T08:16:30.587Z",
   "semaines": [
     {
       "numero": 49,
@@ -445,12 +445,12 @@
           "sousGroupe": null,
           "code": "R5C11",
           "nom": "OptimSys",
-          "salle": "INFO-002",
+          "salle": "INFO-019",
           "profs": [
             "DELECHELLE"
           ],
           "autonomie": false,
-          "brut": "FI3C-R5C11 OptimSys - INFO-002 | DELECHELLE"
+          "brut": "FI3C-R5C11 OptimSys - INFO-019 | DELECHELLE"
         },
         {
           "id": "2026-12-04_10:30_FI3A_SAE5A01",
