@@ -1,7 +1,7 @@
 {
   "version": 1,
   "promo": "FI3",
-  "genereLe": "2026-12-10T08:07:35.100Z",
+  "genereLe": "2026-12-10T19:34:33.678Z",
   "semaines": [
     {
       "numero": 49,
@@ -1015,26 +1015,10 @@
       "lundi": "2026-12-14",
       "cours": [
         {
-          "id": "2026-12-14_08:00_FI3A_R5A05",
+          "id": "2026-12-14_08:15_FI3C_R5C08",
           "date": "2026-12-14",
-          "debut": "08:00",
-          "fin": "09:30",
-          "groupe": "FI3A",
-          "sousGroupe": null,
-          "code": "R5A05",
-          "nom": "ProgAv",
-          "salle": "INFO-013",
-          "profs": [
-            "BELAICHE"
-          ],
-          "autonomie": false,
-          "brut": "FI3A-R5A05-ProgAv - INFO-013 | BELAICHE"
-        },
-        {
-          "id": "2026-12-14_08:00_FI3C_R5C08",
-          "date": "2026-12-14",
-          "debut": "08:00",
-          "fin": "09:30",
+          "debut": "08:15",
+          "fin": "09:45",
           "groupe": "FI3C",
           "sousGroupe": null,
           "code": "R5C08",
@@ -1047,18 +1031,20 @@
           "brut": "FI3C-R5C08 IA - INFO-002 | ATTAL"
         },
         {
-          "id": "2026-12-14_09:30_FI3A_SAE5A01",
+          "id": "2026-12-14_09:30_FI3A_R5A05",
           "date": "2026-12-14",
           "debut": "09:30",
           "fin": "11:00",
           "groupe": "FI3A",
           "sousGroupe": null,
-          "code": "SAE5A01",
-          "nom": "DEV",
+          "code": "R5A05",
+          "nom": "ProgAv",
           "salle": "INFO-013",
-          "profs": [],
-          "autonomie": true,
-          "brut": "FI3A-SAE5A01-DEV - INFO-013 | Autonomie FI3A"
+          "profs": [
+            "BELAICHE"
+          ],
+          "autonomie": false,
+          "brut": "FI3A-R5A05-ProgAv - INFO-013 | BELAICHE"
         },
         {
           "id": "2026-12-14_11:15_FI3A_SAE5A01",
@@ -1183,10 +1169,10 @@
           "brut": "FI3C-R5C04 WebInfoDec - Evaluation - INFO-002 | DELECHELLE"
         },
         {
-          "id": "2026-12-15_11:30_FI3A_DejeunerInfo",
+          "id": "2026-12-15_12:00_FI3A_DejeunerInfo",
           "date": "2026-12-15",
-          "debut": "11:30",
-          "fin": "13:45",
+          "debut": "12:00",
+          "fin": "14:00",
           "groupe": "FI3A",
           "sousGroupe": null,
           "code": null,
@@ -1200,10 +1186,10 @@
           "brut": "Déjeuner Info - !, | ALCOLEI,CASTRO"
         },
         {
-          "id": "2026-12-15_11:30_FI3C_DejeunerInfo",
+          "id": "2026-12-15_12:00_FI3C_DejeunerInfo",
           "date": "2026-12-15",
-          "debut": "11:30",
-          "fin": "13:45",
+          "debut": "12:00",
+          "fin": "14:00",
           "groupe": "FI3C",
           "sousGroupe": null,
           "code": null,
