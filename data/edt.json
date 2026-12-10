@@ -1,7 +1,7 @@
 {
   "version": 1,
   "promo": "FI3",
-  "genereLe": "2026-12-07T16:44:14.489Z",
+  "genereLe": "2026-12-10T08:07:35.100Z",
   "semaines": [
     {
       "numero": 49,
@@ -827,20 +827,18 @@
           "brut": "FI3A-R5A08-QDev - INFO-002 | BELAICHE"
         },
         {
-          "id": "2026-12-10_09:30_FI3C_R5C11",
+          "id": "2026-12-10_09:30_FI3C_R5C13",
           "date": "2026-12-10",
           "debut": "09:30",
           "fin": "11:00",
           "groupe": "FI3C",
           "sousGroupe": null,
-          "code": "R5C11",
-          "nom": "OptimSys",
+          "code": "R5C13",
+          "nom": "TEDS",
           "salle": "INFO-013",
-          "profs": [
-            "DELECHELLE"
-          ],
-          "autonomie": false,
-          "brut": "FI3C-R5C11 OptimSys - INFO-013 | DELECHELLE"
+          "profs": [],
+          "autonomie": true,
+          "brut": "FI3C-R5C13 TEDS - INFO-013 | Autonomie FI3C"
         },
         {
           "id": "2026-12-10_09:35_FI3A1_R5A14",
