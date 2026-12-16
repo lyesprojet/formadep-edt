@@ -1,7 +1,7 @@
 {
   "version": 1,
   "promo": "FI3",
-  "genereLe": "2026-12-14T22:05:12.114Z",
+  "genereLe": "2026-12-16T00:57:45.559Z",
   "semaines": [
     {
       "numero": 49,
@@ -1191,12 +1191,12 @@
           "sousGroupe": null,
           "code": "R5A07",
           "nom": "AutoProd",
-          "salle": "INFO-013",
+          "salle": "DISTANCIEL",
           "profs": [
             "CHIBANI"
           ],
           "autonomie": false,
-          "brut": "FI3A-R5A07-AutoProd - INFO-013 | CHIBANI"
+          "brut": "FI3A-R5A07-AutoProd - DISTANCIEL | CHIBANI"
         },
         {
           "id": "2026-12-15_14:00_FI3C_R5C07",
