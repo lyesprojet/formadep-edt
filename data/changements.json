@@ -2,6 +2,177 @@
   "version": 1,
   "entrees": [
     {
+      "detecteLe": "2026-12-17T17:19:40.430Z",
+      "changements": [
+        {
+          "type": "modification",
+          "groupe": "FI3A",
+          "sousGroupe": null,
+          "avant": {
+            "id": "2026-12-18_08:45_FI3A_SAE5A01",
+            "date": "2026-12-18",
+            "debut": "08:45",
+            "fin": "10:15",
+            "groupe": "FI3A",
+            "sousGroupe": null,
+            "code": "SAE5A01",
+            "nom": "DEV",
+            "salle": "INFO-013",
+            "profs": [],
+            "autonomie": true,
+            "brut": "FI3A-SAE5A01-DEV - INFO-013 | Autonomie FI3A"
+          },
+          "apres": {
+            "id": "2026-12-18_08:45_FI3A_SAE5A01",
+            "date": "2026-12-18",
+            "debut": "08:45",
+            "fin": "10:15",
+            "groupe": "FI3A",
+            "sousGroupe": null,
+            "code": "SAE5A01",
+            "nom": "DEV",
+            "salle": "INFO-013",
+            "profs": [
+              "CHIBANI"
+            ],
+            "autonomie": false,
+            "brut": "FI3A-SAE5A01-DEV - INFO-013 | CHIBANI"
+          },
+          "titre": "Cours modifié",
+          "message": "Ven. 18 déc. 08h45, DEV : autonomie → Chibani"
+        },
+        {
+          "type": "suppression",
+          "groupe": "FI3C",
+          "sousGroupe": null,
+          "avant": {
+            "id": "2026-12-18_08:45_FI3C_SAE5C01",
+            "date": "2026-12-18",
+            "debut": "08:45",
+            "fin": "10:15",
+            "groupe": "FI3C",
+            "sousGroupe": null,
+            "code": "SAE5C01",
+            "nom": "DATA",
+            "salle": "INFO-002",
+            "profs": [],
+            "autonomie": true,
+            "brut": "FI3C-SAE5C01-DATA - INFO-002 | Autonomie FI3C"
+          },
+          "apres": null,
+          "titre": "Cours supprimé",
+          "message": "Ven. 18 déc. 08h45 : DATA n'est plus à l'emploi du temps"
+        },
+        {
+          "type": "ajout",
+          "groupe": "FI3C",
+          "sousGroupe": null,
+          "avant": null,
+          "apres": {
+            "id": "2026-12-18_08:45_FI3C_SAE5C01DATA",
+            "date": "2026-12-18",
+            "debut": "08:45",
+            "fin": "10:15",
+            "groupe": "FI3C",
+            "sousGroupe": null,
+            "code": null,
+            "nom": "SAE5C01-DATA",
+            "salle": "INFO-013",
+            "profs": [
+              "CHIBANI"
+            ],
+            "autonomie": false,
+            "brut": "SAE5C01-DATA - INFO-013. | CHIBANI"
+          },
+          "titre": "Cours ajouté",
+          "message": "Ven. 18 déc. 08h45-10h15 : SAE5C01-DATA en INFO-013 (Chibani)"
+        },
+        {
+          "type": "modification",
+          "groupe": "FI3A",
+          "sousGroupe": null,
+          "avant": {
+            "id": "2026-12-18_10:30_FI3A_SAE5A01",
+            "date": "2026-12-18",
+            "debut": "10:30",
+            "fin": "12:00",
+            "groupe": "FI3A",
+            "sousGroupe": null,
+            "code": "SAE5A01",
+            "nom": "DEV",
+            "salle": "INFO-013",
+            "profs": [],
+            "autonomie": true,
+            "brut": "FI3A-SAE5A01-DEV - INFO-013 | Autonomie FI3A"
+          },
+          "apres": {
+            "id": "2026-12-18_10:30_FI3A_SAE5A01",
+            "date": "2026-12-18",
+            "debut": "10:30",
+            "fin": "12:00",
+            "groupe": "FI3A",
+            "sousGroupe": null,
+            "code": "SAE5A01",
+            "nom": "DEV",
+            "salle": "INFO-013",
+            "profs": [
+              "CHIBANI"
+            ],
+            "autonomie": false,
+            "brut": "FI3A-SAE5A01-DEV - INFO-013 | CHIBANI"
+          },
+          "titre": "Cours modifié",
+          "message": "Ven. 18 déc. 10h30, DEV : autonomie → Chibani"
+        },
+        {
+          "type": "suppression",
+          "groupe": "FI3C",
+          "sousGroupe": null,
+          "avant": {
+            "id": "2026-12-18_10:30_FI3C_SAE5C01",
+            "date": "2026-12-18",
+            "debut": "10:30",
+            "fin": "12:00",
+            "groupe": "FI3C",
+            "sousGroupe": null,
+            "code": "SAE5C01",
+            "nom": "DATA",
+            "salle": "INFO-002",
+            "profs": [],
+            "autonomie": true,
+            "brut": "FI3C-SAE5C01-DATA - INFO-002 | Autonomie FI3C"
+          },
+          "apres": null,
+          "titre": "Cours supprimé",
+          "message": "Ven. 18 déc. 10h30 : DATA n'est plus à l'emploi du temps"
+        },
+        {
+          "type": "ajout",
+          "groupe": "FI3C",
+          "sousGroupe": null,
+          "avant": null,
+          "apres": {
+            "id": "2026-12-18_10:30_FI3C_SAE5C01DATA",
+            "date": "2026-12-18",
+            "debut": "10:30",
+            "fin": "12:00",
+            "groupe": "FI3C",
+            "sousGroupe": null,
+            "code": null,
+            "nom": "SAE5C01-DATA",
+            "salle": "INFO-013",
+            "profs": [
+              "CHIBANI"
+            ],
+            "autonomie": false,
+            "brut": "SAE5C01-DATA - INFO-013. | CHIBANI"
+          },
+          "titre": "Cours ajouté",
+          "message": "Ven. 18 déc. 10h30-12h00 : SAE5C01-DATA en INFO-013 (Chibani)"
+        }
+      ]
+    },
+    {
       "detecteLe": "2026-12-11T21:45:50.389Z",
       "changements": [
         {

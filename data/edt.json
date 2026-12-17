@@ -1,7 +1,7 @@
 {
   "version": 1,
   "promo": "FI3",
-  "genereLe": "2026-12-16T00:57:45.559Z",
+  "genereLe": "2026-12-17T17:19:40.430Z",
   "semaines": [
     {
       "numero": 49,
@@ -1456,23 +1456,27 @@
           "code": "SAE5A01",
           "nom": "DEV",
           "salle": "INFO-013",
-          "profs": [],
-          "autonomie": true,
-          "brut": "FI3A-SAE5A01-DEV - INFO-013 | Autonomie FI3A"
+          "profs": [
+            "CHIBANI"
+          ],
+          "autonomie": false,
+          "brut": "FI3A-SAE5A01-DEV - INFO-013 | CHIBANI"
         },
         {
-          "id": "2026-12-18_08:45_FI3C_SAE5C01",
+          "id": "2026-12-18_08:45_FI3C_SAE5C01DATA",
           "date": "2026-12-18",
           "debut": "08:45",
           "fin": "10:15",
           "groupe": "FI3C",
           "sousGroupe": null,
-          "code": "SAE5C01",
-          "nom": "DATA",
-          "salle": "INFO-002",
-          "profs": [],
-          "autonomie": true,
-          "brut": "FI3C-SAE5C01-DATA - INFO-002 | Autonomie FI3C"
+          "code": null,
+          "nom": "SAE5C01-DATA",
+          "salle": "INFO-013",
+          "profs": [
+            "CHIBANI"
+          ],
+          "autonomie": false,
+          "brut": "SAE5C01-DATA - INFO-013. | CHIBANI"
         },
         {
           "id": "2026-12-18_10:30_FI3A_SAE5A01",
@@ -1484,23 +1488,27 @@
           "code": "SAE5A01",
           "nom": "DEV",
           "salle": "INFO-013",
-          "profs": [],
-          "autonomie": true,
-          "brut": "FI3A-SAE5A01-DEV - INFO-013 | Autonomie FI3A"
+          "profs": [
+            "CHIBANI"
+          ],
+          "autonomie": false,
+          "brut": "FI3A-SAE5A01-DEV - INFO-013 | CHIBANI"
         },
         {
-          "id": "2026-12-18_10:30_FI3C_SAE5C01",
+          "id": "2026-12-18_10:30_FI3C_SAE5C01DATA",
           "date": "2026-12-18",
           "debut": "10:30",
           "fin": "12:00",
           "groupe": "FI3C",
           "sousGroupe": null,
-          "code": "SAE5C01",
-          "nom": "DATA",
-          "salle": "INFO-002",
-          "profs": [],
-          "autonomie": true,
-          "brut": "FI3C-SAE5C01-DATA - INFO-002 | Autonomie FI3C"
+          "code": null,
+          "nom": "SAE5C01-DATA",
+          "salle": "INFO-013",
+          "profs": [
+            "CHIBANI"
+          ],
+          "autonomie": false,
+          "brut": "SAE5C01-DATA - INFO-013. | CHIBANI"
         }
       ]
     },
