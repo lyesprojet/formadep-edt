@@ -147,14 +147,21 @@ export function interpreterTexte(lignesTexte: string[], groupesConnus?: string[]
 
 // ---------- page complète ----------
 
-export function parserPage(html: string): PageEdt {
+export interface Formulaire {
+  semainesDisponibles: SemaineDisponible[];
+  champsCaches: Record<string, string>;
+  actionFormulaire: string;
+  /** La page contient-elle la grille de l'emploi du temps ? */
+  aUneGrille: boolean;
+}
+
+/**
+ * Lit le formulaire de navigation (boutons des semaines, champs cachés) sans exiger la grille.
+ * Pendant les vacances, Formadep peut renvoyer la page sans grille : on s'en sert pour aller
+ * directement aux semaines publiées.
+ */
+export function parserFormulaire(html: string): Formulaire {
   const root = parse(html);
-  const avertissements: string[] = [];
-
-  const panneau = root.querySelector('#paneledt');
-  if (!panneau) throw new ErreurParsing('Panneau #paneledt introuvable (page d\'erreur ou session expirée ?)');
-
-  // Semaines disponibles (boutons rptsemaines)
   const semainesDisponibles: SemaineDisponible[] = root
     .querySelectorAll('input[type=submit]')
     .filter((b) => (b.getAttribute('name') ?? '').startsWith('rptsemaines'))
@@ -168,18 +175,27 @@ export function parserPage(html: string): PageEdt {
         vendredi: dates[1] ? dateCourte(dates[1]) : '',
         active: /\bbtn-primary\b/.test(b.getAttribute('class') ?? ''),
       };
-    });
-  const active = semainesDisponibles.find((s) => s.active);
-  if (!active) throw new ErreurParsing('Semaine active introuvable');
-
-  // Formulaire
-  const form = root.querySelector('form');
+    })
+    .filter((s) => s.lundi);
   const champsCaches: Record<string, string> = {};
   for (const i of root.querySelectorAll('input[type=hidden]')) {
     const n = i.getAttribute('name');
     if (n) champsCaches[n] = decoder(i.getAttribute('value') ?? '');
   }
-  const actionFormulaire = decoder(form?.getAttribute('action') ?? '');
+  const actionFormulaire = decoder(root.querySelector('form')?.getAttribute('action') ?? '');
+  return { semainesDisponibles, champsCaches, actionFormulaire, aUneGrille: !!root.querySelector('#paneledt') };
+}
+
+export function parserPage(html: string): PageEdt {
+  const root = parse(html);
+  const avertissements: string[] = [];
+
+  const panneau = root.querySelector('#paneledt');
+  if (!panneau) throw new ErreurParsing('Panneau #paneledt introuvable (page d\'erreur ou session expirée ?)');
+
+  const { semainesDisponibles, champsCaches, actionFormulaire } = parserFormulaire(html);
+  const active = semainesDisponibles.find((s) => s.active);
+  if (!active) throw new ErreurParsing('Semaine active introuvable');
 
   // Jours : tables .LayerDay, position verticale dans le div parent.
   const jours = root.querySelectorAll('table.LayerDay').map((t) => {

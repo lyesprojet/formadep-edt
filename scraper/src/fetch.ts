@@ -1,4 +1,4 @@
-import { parserPage, type PageEdt } from './parse.ts';
+import { parserFormulaire, parserPage, type PageEdt } from './parse.ts';
 
 export interface ConfigFormadep {
   base: string;
@@ -10,6 +10,8 @@ export interface ConfigFormadep {
   nbSemaines: number;
   /** Pause entre deux requêtes, pour ne pas surcharger le serveur. */
   pauseMs: number;
+  /** Date du jour (AAAA-MM-JJ, heure de Paris). Par défaut : aujourd'hui. Utile pour les tests. */
+  aujourdhui?: string;
 }
 
 export const CONFIG_DEFAUT: ConfigFormadep = {
@@ -63,26 +65,53 @@ class Session {
   }
 }
 
-/** Récupère la semaine en cours et les suivantes. */
+const aujourdhuiParis = () =>
+  new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Paris', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+
+function lundiDe(iso: string): string {
+  const d = new Date(`${iso}T12:00:00Z`);
+  d.setUTCDate(d.getUTCDate() - ((d.getUTCDay() + 6) % 7));
+  return d.toISOString().slice(0, 10);
+}
+
+/**
+ * Récupère la semaine en cours et les suivantes.
+ * Si la semaine en cours n'existe pas (vacances : Formadep renvoie la page sans grille),
+ * on va directement aux semaines publiées à partir d'aujourd'hui. S'il n'y en a aucune,
+ * le résultat est vide : rien n'est publié pour l'instant, ce n'est pas une erreur.
+ */
 export async function recupererSemaines(config: ConfigFormadep = CONFIG_DEFAUT): Promise<PageEdt[]> {
   const session = new Session();
   await session.requete(`${config.base}/Extra/extra_edt?dep=${config.departement}`);
   await pause(config.pauseMs);
 
   const premiere = await session.requete(`${config.base}/multi/multi_edt.aspx?type=2&promo=${config.promo}`);
-  const page0 = parserPage(premiere.html);
-  const pages = [page0];
+  const formulaire = parserFormulaire(premiere.html);
+  const avecSemaineEnCours = formulaire.aUneGrille && formulaire.semainesDisponibles.some((s) => s.active);
 
-  const suivantes = page0.semainesDisponibles
-    .filter((s) => s.lundi > page0.semaine.lundi)
+  // Sans grille ni bouton de semaine, la page n'est pas celle de l'emploi du temps : là, c'est une vraie erreur.
+  if (!formulaire.aUneGrille && !formulaire.semainesDisponibles.length && !/rptsemaines|multi_edt/i.test(premiere.html)) {
+    parserPage(premiere.html); // lève l'erreur explicite
+  }
+
+  const pages: PageEdt[] = [];
+  let reference = lundiDe(config.aujourdhui ?? aujourdhuiParis());
+  if (avecSemaineEnCours) {
+    const page0 = parserPage(premiere.html);
+    pages.push(page0);
+    reference = page0.semaine.lundi;
+  }
+
+  const suivantes = formulaire.semainesDisponibles
+    .filter((s) => (avecSemaineEnCours ? s.lundi > reference : s.lundi >= reference))
     .sort((a, b) => a.lundi.localeCompare(b.lundi))
-    .slice(0, config.nbSemaines - 1);
+    .slice(0, config.nbSemaines - pages.length);
 
-  const cible = new URL(page0.actionFormulaire || premiere.url, premiere.url).toString();
+  const cible = new URL(formulaire.actionFormulaire || premiere.url, premiere.url).toString();
   for (const s of suivantes) {
     await pause(config.pauseMs);
     // Chaque POST part de l'état de la première page (viewstate), comme un clic sur le bouton de la semaine.
-    const corps = new URLSearchParams({ ...page0.champsCaches, [s.bouton]: String(s.numero) });
+    const corps = new URLSearchParams({ ...formulaire.champsCaches, [s.bouton]: String(s.numero) });
     const rep = await session.requete(cible, {
       method: 'POST',
       body: corps.toString(),

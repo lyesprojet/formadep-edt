@@ -53,6 +53,12 @@ export async function executer(o: OptionsExecution): Promise<ResultatExecution> 
   const pages = await o.recuperer();
   for (const p of pages) for (const a of p.avertissements) log(`avertissement semaine ${p.semaine.numero} : ${a}`);
 
+  if (!pages.length) {
+    log('Aucune semaine publiée sur Formadep pour le moment (vacances ?) : données conservées.');
+    if (o.sortieChangements) ecrireJson(o.sortieChangements, []);
+    return { modifie: false, changements: [] };
+  }
+
   const recuperees = pages.map((p) => p.semaine);
   const premierLundi = recuperees.map((s) => s.lundi).sort()[0];
 

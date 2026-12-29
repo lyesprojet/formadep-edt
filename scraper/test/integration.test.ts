@@ -16,6 +16,13 @@ let serveur: Server;
 let base = '';
 const postsRecus: string[] = [];
 
+/** Page renvoyée par Formadep quand la semaine en cours a été supprimée (vacances) : pas de grille. */
+const sansGrille = (html: string) =>
+  html.replace(/<div id="paneledt">[\s\S]*<\/div>\s*<\/form>/, '</form>').replace(/btn-primary/g, 'btn-secondary');
+/** Rien de publié : ni grille ni bouton de semaine. */
+const vide = (html: string) => sansGrille(html).replace(/<div class="semaines">[\s\S]*?<\/div>/, '<div class="semaines"></div>');
+let modeGet: 'normal' | 'vacances' | 'vide' = 'normal';
+
 beforeAll(async () => {
   serveur = createServer((req, res) => {
     const url = new URL(req.url!, 'http://x');
@@ -29,14 +36,17 @@ beforeAll(async () => {
     } else if (url.pathname === '/multi/multi_edt.aspx') {
       res.writeHead(301, { Location: `/multi/multi_edt${url.search}` }).end();
     } else if (url.pathname === '/multi/multi_edt' && req.method === 'GET') {
-      res.writeHead(200).end(fixture(49));
+      const page = fixture(49);
+      res.writeHead(200).end(modeGet === 'vacances' ? sansGrille(page) : modeGet === 'vide' ? vide(page) : page);
     } else if (url.pathname === '/multi/multi_edt' && req.method === 'POST') {
       let corps = '';
       req.on('data', (c) => (corps += c));
       req.on('end', () => {
         postsRecus.push(corps);
         const p = new URLSearchParams(corps);
-        if (p.get('rptsemaines$ctl14$ctl00') === '50' && p.get('__VIEWSTATE') === 'VIEWSTATE_49') res.writeHead(200).end(fixture(50));
+        if (p.get('__VIEWSTATE') !== 'VIEWSTATE_49') res.writeHead(302, { Location: '/pageerreur.htm' }).end();
+        else if (p.get('rptsemaines$ctl14$ctl00') === '50') res.writeHead(200).end(fixture(50));
+        else if (p.get('rptsemaines$ctl13$ctl00') === '49') res.writeHead(200).end(fixture(49));
         else res.writeHead(302, { Location: '/pageerreur.htm' }).end();
       });
     } else {
@@ -53,6 +63,25 @@ describe('recupererSemaines (faux serveur)', () => {
     const pages = await recupererSemaines({ ...CONFIG_DEFAUT, base, nbSemaines: 2, pauseMs: 0 });
     expect(pages.map((p) => p.semaine.lundi)).toEqual(['2026-11-30', '2026-12-07']);
     expect(postsRecus.at(-1)).toContain('__EVENTVALIDATION=EVENTVALIDATION_49');
+  });
+
+  it('vacances : semaine en cours supprimée, va directement aux semaines publiées', async () => {
+    modeGet = 'vacances';
+    try {
+      const pages = await recupererSemaines({ ...CONFIG_DEFAUT, base, nbSemaines: 2, pauseMs: 0, aujourdhui: '2026-12-01' });
+      expect(pages.map((p) => p.semaine.lundi)).toEqual(['2026-11-30', '2026-12-07']);
+    } finally {
+      modeGet = 'normal';
+    }
+  });
+
+  it('rien de publié : résultat vide, pas d\'erreur', async () => {
+    modeGet = 'vide';
+    try {
+      expect(await recupererSemaines({ ...CONFIG_DEFAUT, base, nbSemaines: 2, pauseMs: 0, aujourdhui: '2026-12-29' })).toEqual([]);
+    } finally {
+      modeGet = 'normal';
+    }
   });
 
   it('échoue clairement si la session n\'est pas ouverte', async () => {
@@ -100,6 +129,16 @@ describe('executer (bout en bout)', () => {
     expect(r.changements).toEqual([]);
     expect(JSON.parse(readFileSync(sortie, 'utf8'))).toEqual([]);
     expect(existsSync(join(dossier, 'changements.json'))).toBe(false);
+  });
+
+  it('aucune semaine récupérée : données conservées, sans changement', async () => {
+    const dossier = mkdtempSync(join(tmpdir(), 'edt-'));
+    const log = () => {};
+    await executer({ dossierData: dossier, recuperer: async () => pages, log });
+    const avant = readFileSync(join(dossier, 'edt.json'), 'utf8');
+    const r = await executer({ dossierData: dossier, recuperer: async () => [], log });
+    expect(r).toEqual({ modifie: false, changements: [] });
+    expect(readFileSync(join(dossier, 'edt.json'), 'utf8')).toBe(avant);
   });
 
   it('garde les semaines passées', async () => {

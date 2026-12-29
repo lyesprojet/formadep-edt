@@ -2,8 +2,8 @@ name: Mise à jour de l'EDT
 
 on:
   schedule:
-    # Toutes les 30 min de 5h à 21h UTC (6h-22h30 l'hiver, 7h-23h30 l'été à Paris).
-    - cron: '*/30 5-21 * * *'
+    # Toutes les 30 min (à :17 et :47, loin des heures pile, très chargées) de 5h à 21h UTC.
+    - cron: '17,47 5-21 * * *'
     # Le 1er du mois : maintien en vie (GitHub désactive les tâches planifiées après 60 jours sans activité).
     - cron: '17 4 1 * *'
   workflow_dispatch:
@@ -29,9 +29,9 @@ jobs:
       run:
         working-directory: scraper
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v5
         with:
           node-version: 22
           cache: npm
