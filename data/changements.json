@@ -2,6 +2,219 @@
   "version": 1,
   "entrees": [
     {
+      "detecteLe": "2026-12-30T20:14:51.272Z",
+      "changements": [
+        {
+          "type": "modification",
+          "groupe": "FI3A",
+          "sousGroupe": null,
+          "avant": {
+            "id": "2027-01-27_14:00_FI3A_R5A14",
+            "date": "2027-01-27",
+            "debut": "14:00",
+            "fin": "15:30",
+            "groupe": "FI3A",
+            "sousGroupe": null,
+            "code": "R5A14",
+            "nom": "Anglais",
+            "salle": "AMPHI CHIMIE",
+            "profs": [
+              "MONGELLAZ"
+            ],
+            "autonomie": false,
+            "brut": "FI3A-R5A14 Anglais - AMPHI CHIMIE | MONGELLAZ"
+          },
+          "apres": {
+            "id": "2027-01-27_14:00_FI3A_R5A14",
+            "date": "2027-01-27",
+            "debut": "14:00",
+            "fin": "15:30",
+            "groupe": "FI3A",
+            "sousGroupe": null,
+            "code": "R5A14",
+            "nom": "Anglais",
+            "salle": "Evaluation",
+            "profs": [
+              "AMPHI CHIMIE",
+              "MONGELLAZ"
+            ],
+            "autonomie": false,
+            "brut": "FI3A-R5A14 Anglais - Evaluation - AMPHI CHIMIE | MONGELLAZ"
+          },
+          "titre": "Cours modifié",
+          "message": "Mer. 27 janv. 14h00, Anglais : salle AMPHI CHIMIE → Evaluation, Mongellaz → Amphi Chimie, Mongellaz"
+        },
+        {
+          "type": "suppression",
+          "groupe": "FI3C",
+          "sousGroupe": null,
+          "avant": {
+            "id": "2027-01-27_14:00_FI3C_R5C12Anglais",
+            "date": "2027-01-27",
+            "debut": "14:00",
+            "fin": "15:30",
+            "groupe": "FI3C",
+            "sousGroupe": null,
+            "code": null,
+            "nom": "R5C12 Anglais",
+            "salle": "AMPHI-CHIMIE",
+            "profs": [
+              "MONGELLAZ"
+            ],
+            "autonomie": false,
+            "brut": "R5C12 Anglais - AMPHI-CHIMIE. | MONGELLAZ"
+          },
+          "apres": null,
+          "titre": "Cours supprimé",
+          "message": "Mer. 27 janv. 14h00 : R5C12 Anglais n'est plus à l'emploi du temps"
+        },
+        {
+          "type": "ajout",
+          "groupe": "FI3C",
+          "sousGroupe": null,
+          "avant": null,
+          "apres": {
+            "id": "2027-01-27_14:00_FI3C_R5C12Evaluation",
+            "date": "2027-01-27",
+            "debut": "14:00",
+            "fin": "15:30",
+            "groupe": "FI3C",
+            "sousGroupe": null,
+            "code": null,
+            "nom": "R5C12 Evaluation",
+            "salle": "AMPHI-CHIMIE",
+            "profs": [
+              "MONGELLAZ"
+            ],
+            "autonomie": false,
+            "brut": "R5C12 Evaluation - AMPHI-CHIMIE. | MONGELLAZ"
+          },
+          "titre": "Cours ajouté",
+          "message": "Mer. 27 janv. 14h00-15h30 : R5C12 Evaluation en AMPHI-CHIMIE (Mongellaz)"
+        },
+        {
+          "type": "ajout",
+          "groupe": "FI3A",
+          "sousGroupe": null,
+          "avant": null,
+          "apres": {
+            "id": "2027-01-27_15:45_FI3A_R6A06",
+            "date": "2027-01-27",
+            "debut": "15:45",
+            "fin": "17:15",
+            "groupe": "FI3A",
+            "sousGroupe": null,
+            "code": "R6A06",
+            "nom": "MaintAv",
+            "salle": "INFO-013",
+            "profs": [
+              "CHIBANI"
+            ],
+            "autonomie": false,
+            "brut": "FI3A-R6A06-MaintAv - INFO-013 | CHIBANI"
+          },
+          "titre": "Cours ajouté",
+          "message": "Mer. 27 janv. 15h45-17h15 : MaintAv en INFO-013 (Chibani)"
+        },
+        {
+          "type": "ajout",
+          "groupe": "FI3A",
+          "sousGroupe": null,
+          "avant": null,
+          "apres": {
+            "id": "2027-01-29_08:45_FI3A_R6A06",
+            "date": "2027-01-29",
+            "debut": "08:45",
+            "fin": "10:15",
+            "groupe": "FI3A",
+            "sousGroupe": null,
+            "code": "R6A06",
+            "nom": "MaintAv",
+            "salle": "INFO-013",
+            "profs": [
+              "CHIBANI"
+            ],
+            "autonomie": false,
+            "brut": "FI3A-R6A06-MaintAv - INFO-013 | CHIBANI"
+          },
+          "titre": "Cours ajouté",
+          "message": "Ven. 29 janv. 08h45-10h15 : MaintAv en INFO-013 (Chibani)"
+        },
+        {
+          "type": "ajout",
+          "groupe": "FI3A",
+          "sousGroupe": null,
+          "avant": null,
+          "apres": {
+            "id": "2027-01-29_10:30_FI3A_R6A06",
+            "date": "2027-01-29",
+            "debut": "10:30",
+            "fin": "12:00",
+            "groupe": "FI3A",
+            "sousGroupe": null,
+            "code": "R6A06",
+            "nom": "MaintAv",
+            "salle": "INFO-013",
+            "profs": [
+              "CHIBANI"
+            ],
+            "autonomie": false,
+            "brut": "FI3A-R6A06-MaintAv - INFO-013 | CHIBANI"
+          },
+          "titre": "Cours ajouté",
+          "message": "Ven. 29 janv. 10h30-12h00 : MaintAv en INFO-013 (Chibani)"
+        },
+        {
+          "type": "ajout",
+          "groupe": "FI3A",
+          "sousGroupe": null,
+          "avant": null,
+          "apres": {
+            "id": "2027-01-29_14:00_FI3A_R6A06",
+            "date": "2027-01-29",
+            "debut": "14:00",
+            "fin": "15:30",
+            "groupe": "FI3A",
+            "sousGroupe": null,
+            "code": "R6A06",
+            "nom": "MaintAv",
+            "salle": "INFO-013",
+            "profs": [
+              "CHIBANI"
+            ],
+            "autonomie": false,
+            "brut": "FI3A-R6A06-MaintAv - INFO-013 | CHIBANI"
+          },
+          "titre": "Cours ajouté",
+          "message": "Ven. 29 janv. 14h00-15h30 : MaintAv en INFO-013 (Chibani)"
+        },
+        {
+          "type": "ajout",
+          "groupe": "FI3A",
+          "sousGroupe": null,
+          "avant": null,
+          "apres": {
+            "id": "2027-01-29_15:45_FI3A_R6A06",
+            "date": "2027-01-29",
+            "debut": "15:45",
+            "fin": "17:15",
+            "groupe": "FI3A",
+            "sousGroupe": null,
+            "code": "R6A06",
+            "nom": "MaintAv",
+            "salle": "INFO-013",
+            "profs": [
+              "CHIBANI"
+            ],
+            "autonomie": false,
+            "brut": "FI3A-R6A06-MaintAv - INFO-013 | CHIBANI"
+          },
+          "titre": "Cours ajouté",
+          "message": "Ven. 29 janv. 15h45-17h15 : MaintAv en INFO-013 (Chibani)"
+        }
+      ]
+    },
+    {
       "detecteLe": "2026-12-30T12:49:29.816Z",
       "changements": [
         {
