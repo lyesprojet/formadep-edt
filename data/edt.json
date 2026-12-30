@@ -1,7 +1,7 @@
 {
   "version": 1,
   "promo": "FI3",
-  "genereLe": "2026-12-30T01:53:16.979Z",
+  "genereLe": "2026-12-30T12:49:29.816Z",
   "semaines": [
     {
       "numero": 49,
@@ -2138,20 +2138,18 @@
           "brut": "FI3C-R5C08 IA - INFO-002 | ATTAL"
         },
         {
-          "id": "2027-01-11_15:45_FI3A_R5A12",
+          "id": "2027-01-11_15:45_FI3A_SAE5A01",
           "date": "2027-01-11",
           "debut": "15:45",
           "fin": "17:15",
           "groupe": "FI3A",
           "sousGroupe": null,
-          "code": "R5A12",
-          "nom": "ModelMath",
+          "code": "SAE5A01",
+          "nom": "DEV",
           "salle": "INFO-013",
-          "profs": [
-            "CARTIER"
-          ],
-          "autonomie": false,
-          "brut": "FI3A-R5A12 ModelMath - INFO-013 | CARTIER"
+          "profs": [],
+          "autonomie": true,
+          "brut": "FI3A-SAE5A01-DEV - INFO-013 | Autonomie FI3A"
         },
         {
           "id": "2027-01-12_09:30_FI3C_SAE5C01",
@@ -2199,18 +2197,20 @@
           "brut": "FI3C-SAE5C01-DATA - INFO-002 | Autonomie FI3C"
         },
         {
-          "id": "2027-01-12_14:00_FI3A_SAE5A01",
+          "id": "2027-01-12_14:00_FI3A_R5A12",
           "date": "2027-01-12",
           "debut": "14:00",
           "fin": "15:30",
           "groupe": "FI3A",
           "sousGroupe": null,
-          "code": "SAE5A01",
-          "nom": "DEV",
-          "salle": "INFO-002",
-          "profs": [],
-          "autonomie": true,
-          "brut": "FI3A-SAE5A01-DEV - INFO-002 | Autonomie FI3A"
+          "code": "R5A12",
+          "nom": "ModelMath",
+          "salle": "INFO-013",
+          "profs": [
+            "CARTIER"
+          ],
+          "autonomie": false,
+          "brut": "FI3A-R5A12 ModelMath - INFO-013 | CARTIER"
         },
         {
           "id": "2027-01-12_14:00_FI3C_SAE5C01",

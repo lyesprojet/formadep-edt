@@ -2,6 +2,85 @@
   "version": 1,
   "entrees": [
     {
+      "detecteLe": "2026-12-30T12:49:29.816Z",
+      "changements": [
+        {
+          "type": "deplacement",
+          "groupe": "FI3A",
+          "sousGroupe": null,
+          "avant": {
+            "id": "2027-01-12_14:00_FI3A_SAE5A01",
+            "date": "2027-01-12",
+            "debut": "14:00",
+            "fin": "15:30",
+            "groupe": "FI3A",
+            "sousGroupe": null,
+            "code": "SAE5A01",
+            "nom": "DEV",
+            "salle": "INFO-002",
+            "profs": [],
+            "autonomie": true,
+            "brut": "FI3A-SAE5A01-DEV - INFO-002 | Autonomie FI3A"
+          },
+          "apres": {
+            "id": "2027-01-11_15:45_FI3A_SAE5A01",
+            "date": "2027-01-11",
+            "debut": "15:45",
+            "fin": "17:15",
+            "groupe": "FI3A",
+            "sousGroupe": null,
+            "code": "SAE5A01",
+            "nom": "DEV",
+            "salle": "INFO-013",
+            "profs": [],
+            "autonomie": true,
+            "brut": "FI3A-SAE5A01-DEV - INFO-013 | Autonomie FI3A"
+          },
+          "titre": "Cours déplacé",
+          "message": "DEV : Mar. 12 janv. 14h00 → Lun. 11 janv. 15h45, en INFO-013"
+        },
+        {
+          "type": "deplacement",
+          "groupe": "FI3A",
+          "sousGroupe": null,
+          "avant": {
+            "id": "2027-01-11_15:45_FI3A_R5A12",
+            "date": "2027-01-11",
+            "debut": "15:45",
+            "fin": "17:15",
+            "groupe": "FI3A",
+            "sousGroupe": null,
+            "code": "R5A12",
+            "nom": "ModelMath",
+            "salle": "INFO-013",
+            "profs": [
+              "CARTIER"
+            ],
+            "autonomie": false,
+            "brut": "FI3A-R5A12 ModelMath - INFO-013 | CARTIER"
+          },
+          "apres": {
+            "id": "2027-01-12_14:00_FI3A_R5A12",
+            "date": "2027-01-12",
+            "debut": "14:00",
+            "fin": "15:30",
+            "groupe": "FI3A",
+            "sousGroupe": null,
+            "code": "R5A12",
+            "nom": "ModelMath",
+            "salle": "INFO-013",
+            "profs": [
+              "CARTIER"
+            ],
+            "autonomie": false,
+            "brut": "FI3A-R5A12 ModelMath - INFO-013 | CARTIER"
+          },
+          "titre": "Cours déplacé",
+          "message": "ModelMath : Lun. 11 janv. 15h45 → Mar. 12 janv. 14h00"
+        }
+      ]
+    },
+    {
       "detecteLe": "2026-12-18T16:43:15.519Z",
       "changements": [
         {
