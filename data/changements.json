@@ -2,6 +2,83 @@
   "version": 1,
   "entrees": [
     {
+      "detecteLe": "2026-12-31T13:05:37.707Z",
+      "changements": [
+        {
+          "type": "suppression",
+          "groupe": "FI3A",
+          "sousGroupe": null,
+          "avant": {
+            "id": "2027-01-27_15:45_FI3A_R6A06",
+            "date": "2027-01-27",
+            "debut": "15:45",
+            "fin": "17:15",
+            "groupe": "FI3A",
+            "sousGroupe": null,
+            "code": "R6A06",
+            "nom": "MaintAv",
+            "salle": "INFO-013",
+            "profs": [
+              "CHIBANI"
+            ],
+            "autonomie": false,
+            "brut": "FI3A-R6A06-MaintAv - INFO-013 | CHIBANI"
+          },
+          "apres": null,
+          "titre": "Cours supprimé",
+          "message": "Mer. 27 janv. 15h45 : MaintAv n'est plus à l'emploi du temps"
+        },
+        {
+          "type": "ajout",
+          "groupe": "FI3A",
+          "sousGroupe": null,
+          "avant": null,
+          "apres": {
+            "id": "2027-01-27_15:45_FI3A_SAE6A01",
+            "date": "2027-01-27",
+            "debut": "15:45",
+            "fin": "17:15",
+            "groupe": "FI3A",
+            "sousGroupe": null,
+            "code": "SAE6A01",
+            "nom": "DEV",
+            "salle": "RT-AMPHI",
+            "profs": [
+              "CHIBANI"
+            ],
+            "autonomie": false,
+            "brut": "FI3A-SAE6A01-DEV - RT-AMPHI | CHIBANI"
+          },
+          "titre": "Cours ajouté",
+          "message": "Mer. 27 janv. 15h45-17h15 : DEV en RT-AMPHI (Chibani)"
+        },
+        {
+          "type": "ajout",
+          "groupe": "FI3C",
+          "sousGroupe": null,
+          "avant": null,
+          "apres": {
+            "id": "2027-01-27_15:45_FI3C_SAE6C01DATA",
+            "date": "2027-01-27",
+            "debut": "15:45",
+            "fin": "17:15",
+            "groupe": "FI3C",
+            "sousGroupe": null,
+            "code": null,
+            "nom": "SAE6C01-DATA",
+            "salle": "RT-AMPHI",
+            "profs": [
+              "CHIBANI"
+            ],
+            "autonomie": false,
+            "brut": "SAE6C01-DATA - RT-AMPHI. | CHIBANI"
+          },
+          "titre": "Cours ajouté",
+          "message": "Mer. 27 janv. 15h45-17h15 : SAE6C01-DATA en RT-AMPHI (Chibani)"
+        }
+      ]
+    },
+    {
       "detecteLe": "2026-12-30T20:14:51.272Z",
       "changements": [
         {

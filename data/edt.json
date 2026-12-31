@@ -1,7 +1,7 @@
 {
   "version": 1,
   "promo": "FI3",
-  "genereLe": "2026-12-30T20:14:51.272Z",
+  "genereLe": "2026-12-31T13:05:37.707Z",
   "semaines": [
     {
       "numero": 49,
@@ -3155,20 +3155,36 @@
           "brut": "R5C12 Evaluation - AMPHI-CHIMIE. | MONGELLAZ"
         },
         {
-          "id": "2027-01-27_15:45_FI3A_R6A06",
+          "id": "2027-01-27_15:45_FI3A_SAE6A01",
           "date": "2027-01-27",
           "debut": "15:45",
           "fin": "17:15",
           "groupe": "FI3A",
           "sousGroupe": null,
-          "code": "R6A06",
-          "nom": "MaintAv",
-          "salle": "INFO-013",
+          "code": "SAE6A01",
+          "nom": "DEV",
+          "salle": "RT-AMPHI",
           "profs": [
             "CHIBANI"
           ],
           "autonomie": false,
-          "brut": "FI3A-R6A06-MaintAv - INFO-013 | CHIBANI"
+          "brut": "FI3A-SAE6A01-DEV - RT-AMPHI | CHIBANI"
+        },
+        {
+          "id": "2027-01-27_15:45_FI3C_SAE6C01DATA",
+          "date": "2027-01-27",
+          "debut": "15:45",
+          "fin": "17:15",
+          "groupe": "FI3C",
+          "sousGroupe": null,
+          "code": null,
+          "nom": "SAE6C01-DATA",
+          "salle": "RT-AMPHI",
+          "profs": [
+            "CHIBANI"
+          ],
+          "autonomie": false,
+          "brut": "SAE6C01-DATA - RT-AMPHI. | CHIBANI"
         },
         {
           "id": "2027-01-28_09:30_FI3A_SAE502Portfolio",
